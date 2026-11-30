@@ -4,7 +4,7 @@
 > 先聚焦 design，后续再扩到其他方向。
 > 仓库：https://github.com/jaxxchen003/awesome-codex-skills
 
-📊 **收录 skill：165** ｜ 🕐 **最后更新：2026-11-30** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
+📊 **收录 skill：173** ｜ 🕐 **最后更新：2026-12-01** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
 
 ---
 
@@ -55,13 +55,15 @@
 > 2026-11-29：本轮新增 7 条（#146 Ultimate-designer、#147 ui-reference-design、#148 app-design-skill、#149 kosha，均为网页设计；#150 lofibot-design，生图；#151 vibe-masterpiece-skill、#152 motion-graphic-antigravity-skill，均为生视频；全部为 2026-11-28 新建）。GitHub Search 本轮 8 次查询共 24 个 2026-11-28 新建候选，核验后 7 条入库；其余 17 条因无参考图 / 视频、未提及 Codex、超范围、合集型或仓库为空暂缓，见“暂不收录”（其中 8 条首轮 GitHub API 403 系未登录限流耗尽，改走 GitHub connector 复核）。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 404×4 / 429×1，重试一次仍 404×4 / 429×1，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅已收条目的 taste-skill 2.5 教程、unslop 评测与 OpenAI 官方 Product Design 插件 ideate skill，无可追溯原作者的新条目）；另见 uxpilot-ai/frontend-design-skill（2026-11-25 创建，194★）因 README 与仓库内无任何参考图 / 视频暂缓，见“暂不收录”。skills.sh 首页已取到（200，928KB，JS 渲染、静态 HTML 未见新条目）；agentsuses /new 仍 404；open-design.ai 首页已取到（200，405KB，未见新条目）；SkillsMP 连接失败，聚合站覆盖有缺口。hotskills.dev/new 已取到（200，322KB，静态 HTML 已改为 JS 渲染、仅含 1 条自有仓库链接，未带出可入库的设计类新条目）。abeerkhalique/design-critique-skill 2026-11-29 复查：README 仍 404，继续暂缓。
 > 2026-11-30：本轮新增 13 条（#153 liquid-glass-skill、#154 preslop、#155 cara-propria、#156 kanvas-studio，均为网页设计；#157 gufeng-design，生图；#158 fango-cut、#159 deaddrop-studio、#160 yuuhann-video-studio、#161 gerak-studio-motion、#162 pixel-explainer、#163 ciencia-ilustrada、#164 anima、#165 orencut，均为生视频；其中 #153–#155、#157–#164 为 2026-11-29 新建，#156、#165 为补录：kanvas-studio 创建于 2026-11-24，orencut 创建于 2026-11-25，分别由 hotskills.dev feed 线索追溯到原作者后入库；两者 2026-11-28 曾因 README 无媒体暂缓，本轮复核 README 已补成品截图 / 演示 GIF，改判入库）。GitHub Search 本轮 8 次查询共 40 个 2026-11-29 新建候选，核验后 11 条入库；其余 29 条因无参考图 / 视频、仅徽章 / 标题横幅图、合集型、超范围、未提及 Codex 或无 README 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 404×5，重试一次仍 404×5，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅已收条目的 taste-skill 2.5 教程、unslop 评测与 uxpilot 前端设计 skill 报道，无可追溯原作者的新条目）。skills.sh 首页已取到（200，932KB，JS 渲染、静态 HTML 未见新条目）；agentsuses /new 仍 404；open-design.ai 首页已取到（200，405KB，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev/new 静态 HTML 已改为 JS 渲染，改走 feed.xml（200，最新至 2026-11-28，带出 kanvas-studio、orencut 两条补录与 9 条暂缓线索）。abeerkhalique/design-critique-skill 2026-11-30 复查：README 仍 404，继续暂缓。
 >
+> 2026-12-01：本轮新增 8 条（#166 oled-micro-ui、#167 caseboard-ppt，均为网页设计；#168 ming-app-promo-video、#169 guizang-audio-drama-skill、#170 reeldna、#171 reel-motion-design，均为生视频；另补录 2 条：#172 maneki-vfx，2026-11-29 创建；#173 celshorts，2026-11-28 创建，均由 hotskills.dev feed 线索追溯到原作者后入库）。GitHub Search 本轮 8 次查询共 31 个 2026-11-30 新建候选，核验后 6 条入库；其余 25 条因无参考图 / 视频、仅流程示意图、合集型、超范围、未提及 Codex 或无 README 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 404×5，重试一次仍 404×5，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅已收条目的 taste-skill 2.5 教程、unslop 评测、notchbird 聚合榜与 Google demolab 报道，无可追溯原作者的新条目）；另见 google-gemini/demolab 的 gemini-frontend-design（2026-11-24 @_philschmid X 原帖宣布，仓库无媒体、X 原帖截图直链未定位，暂缓，见“暂不收录”）。skills.sh 首页已取到（200，约 924KB，JS 渲染、静态 HTML 未见新条目）；agentsuses /new 仍 404；open-design.ai 首页已取到（200，约 405KB，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-11-29，带出 maneki-vfx、celshorts 两条补录与 rahadexe/agent-video-editor、GabrielBigardi/ui-icons-skill、harusan-renzyu/handdrawing-skill 三条暂缓线索）。abeerkhalique/design-critique-skill 2026-12-01 复查：README 仍 404，继续暂缓。
+>
 ---
 
 ## 📑 目录
 
-- [🌐 网页设计](#-网页设计)（75）
+- [🌐 网页设计](#-网页设计)（77）
 - [🖼️ 生图](#️-生图)（13）
-- [🎬 生视频](#-生视频)（77）
+- [🎬 生视频](#-生视频)（83）
 - [🤝 参与方式](#-参与方式)
 - [⚠️ 免责声明](#️-免责声明)
 
@@ -636,6 +638,20 @@
 - **参考图**：首页截图 https://raw.githubusercontent.com/ranggaoscar/kanvas-studio/main/assets/screenshot-home.png ；数据演示文稿截图 https://raw.githubusercontent.com/ranggaoscar/kanvas-studio/main/assets/screenshot-dataviz-deck.png
 - **类型**：代码生成（MCP 设计引擎 + 代码导出）
 - **备注**：补录：2026-11-24 创建，本轮由 hotskills.dev feed 线索追溯到原作者后入库；2026-11-28 曾因 README 无媒体暂缓，本轮复核 README 已补 6 张成品截图，改判入库。
+
+### 166. oled-micro-ui — 品牌 VIS 驱动的微屏与 Bento 数据卡片 🟡
+- **作者**：leil894-collab
+- **仓库**：https://github.com/leil894-collab/oled-micro-ui（2★，MIT，2026-12-01 核验；创建 2026-11-30；`skills/oled-micro-ui/SKILL.md`）
+- **一句话**：品牌 VIS 驱动的高对比微屏与模块化数据卡片设计 skill：45 屏微屏母版（5×9）、Bento 仪表盘、微信小程序卡片与信息图卡片，跨端迁移到网页、后台、小程序与穿戴微屏，支持 Codex。
+- **参考图**：45 屏母版总览 https://raw.githubusercontent.com/leil894-collab/oled-micro-ui/main/assets/previews/00-studio-45-screens.png ；Bento 仪表盘示例 https://raw.githubusercontent.com/leil894-collab/oled-micro-ui/main/assets/previews/02-web-bento-dashboard.png
+- **类型**：代码生成（SVG 矢量微图表骨架 + 界面代码）
+
+### 167. caseboard-ppt — 奖项评选 Caseboard 案例板设计 🟡
+- **作者**：pansunian
+- **仓库**：https://github.com/pansunian/caseboard-ppt（0★，MIT，2026-12-01 核验；创建 2026-11-30；`skills/caseboard-ppt/SKILL.md`）
+- **一句话**：Codex-first 的奖项评选 Caseboard 设计 skill：把项目案例排成单页案例板或可编辑 PPT，正文、数据、图注可编辑，照片与 Logo 可分别替换，默认 16:9 并按评选要求适配尺寸。
+- **参考图**：构图机制示例 https://raw.githubusercontent.com/pansunian/caseboard-ppt/main/skills/caseboard-ppt/assets/mechanism-library/selected-preview.svg
+- **类型**：代码生成（PPT / 展板版式代码生成）
 
 ---
 
@@ -1345,6 +1361,50 @@
 - **类型**：代码生成（Remotion 动效组件）
 - **备注**：补录：2026-11-25 创建，本轮由 hotskills.dev feed 线索追溯到原作者后入库；2026-11-28 曾因 README 无媒体暂缓，本轮复核 README 已补演示 GIF 与组件截图，改判入库。
 
+### 168. ming-app-promo-video — 真实 App 录屏转 3D 手机宣传片 🟡
+- **作者**：LiMingHuaGit
+- **仓库**：https://github.com/LiMingHuaGit/ming-app-promo-video（0★，MIT，2026-12-01 核验；创建 2026-11-30；根目录 SKILL.md）
+- **一句话**：把真实 App 录屏做成电影感 3D 手机宣传片的 Agent Skill：16:9 与 9:16 双版，结构化复现产品亮点而非套模板，支持 Codex。
+- **参考图**：横版海报 https://raw.githubusercontent.com/LiMingHuaGit/ming-app-promo-video/main/landing/public/assets/horizontal-poster.webp ；竖版海报 https://raw.githubusercontent.com/LiMingHuaGit/ming-app-promo-video/main/landing/public/assets/vertical-poster.webp
+- **类型**：代码生成（Remotion 3D 宣传片）
+
+### 169. guizang-audio-drama-skill — 广播剧配画成片：插画 + 字幕 + 提示词展示 🟡
+- **作者**：op7418
+- **仓库**：https://github.com/op7418/guizang-audio-drama-skill（0★，AGPL-3.0，2026-12-01 核验；创建 2026-11-30；根目录 SKILL.md）
+- **一句话**：把 AI 生成的多人广播剧配成带插画、完整字幕和提示词展示的视频：只用即梦图像模型出静态图，运动和特效由 HyperFrames 完成，支持 Codex。
+- **参考图**：成片画面 https://raw.githubusercontent.com/op7418/guizang-audio-drama-skill/main/assets/readme/hero.jpg ；分镜示例 https://raw.githubusercontent.com/op7418/guizang-audio-drama-skill/main/assets/readme/frames.jpg
+- **类型**：代码 + 模型混合（即梦生图 + HyperFrames 代码动效）
+
+### 170. reeldna — 把 3 条参考 Reel 的剪辑风格逆向成可复用 skill 🟡
+- **作者**：ARG-NILLS
+- **仓库**：https://github.com/ARG-NILLS/reeldna（0★，MIT，2026-12-01 核验；创建 2026-11-30；`skills/reeldna/SKILL.md`）
+- **一句话**：把 3 条参考视频（Reels / Shorts / 动态图形）的剪辑风格逆向成 contact sheet 与 style_spec.json，再用 HyperFrames 按同风格出新视频，附对齐审计，支持 Codex。
+- **参考图**：演示预告 GIF https://raw.githubusercontent.com/ARG-NILLS/reeldna/main/assets/demo/reeldna-trailer.gif
+- **类型**：代码 + 模型混合（HyperFrames 代码渲染 + 可选模型配图 / 配音）
+
+### 171. reel-motion-design — 参考驱动的动态设计 Reel：动效排版与转场开场 🟡
+- **作者**：7-Kay26
+- **仓库**：https://github.com/7-Kay26/reel-motion-design（0★，许可证未声明，2026-12-01 核验；创建 2026-11-30；`skills/reel-motion-design/SKILL.md`）
+- **一句话**：参考驱动的动态设计 Reel skill：动效排版、创作者开场、logo 与 UI 揭示、音画同步剪辑，可直接按作者原版 Turning Lens 开场复刻，支持 Codex。
+- **参考视频**：作者原版 Turning Lens 开场 Reel https://www.instagram.com/seven_kay_/reel/DgXg_METoND/
+- **类型**：代码生成（动效剪辑时间线）
+
+### 172. maneki-vfx — 一句话出 Godot 游戏特效：JSON 编译成 GLSL 🟡
+- **作者**：francosae
+- **仓库**：https://github.com/francosae/maneki-vfx（41★，MIT，2026-12-01 核验；创建 2026-11-29；`skills/maneki-vfx/SKILL.md`）
+- **一句话**：Godot 4 游戏特效 skill：用文字描述特效，coding agent 以 JSON 编译成 GLSL 生成，63 个示例特效、12 种风格，支持 Codex。
+- **参考图**：特效总览 https://raw.githubusercontent.com/francosae/maneki-vfx/main/docs/media/hero.webp
+- **类型**：代码生成（JSON→GLSL 游戏特效）
+- **备注**：补录：2026-11-29 创建，本轮由 hotskills.dev feed 线索追溯到原作者后入库。
+
+### 173. celshorts — 手绘墨水卡通短片：零 AI 图片，逐帧手绘 🟡
+- **作者**：BaselAshraf81
+- **仓库**：https://github.com/BaselAshraf81/celshorts（4★，MIT，2026-12-01 核验；创建 2026-11-28；`skills/celshorts/SKILL.md`）
+- **一句话**：手绘墨水卡通短片 skill：零 AI 图片，agent 用 Python 逐帧手绘每一线、加配乐，渲染 10–120 秒竖版短片，支持 Codex。
+- **参考图**：示例场景《The Bell Seller》https://raw.githubusercontent.com/BaselAshraf81/celshorts/main/docs/preview.webp
+- **类型**：代码生成（Python 逐帧手绘）
+- **备注**：补录：2026-11-28 创建，本轮由 hotskills.dev feed 线索追溯到原作者后入库。
+
 ---
 
 ## 暂不收录（已查到，缺源头或未核验）
@@ -1497,6 +1557,13 @@
 - **2026-11-29 新建候选、未提及 Codex 暂缓**：therealechan/design-skills（UI / 数据可视化 / 动效 skill，3 个 SKILL.md，有截图与 demo.mp4，但 README 与 SKILL.md 均 0 处提及 Codex）、chunlik/ui-lab-design（102 个交互组件 UI 知识库，README 与 SKILL.md 均 0 处提及 Codex、无媒体）、zachshallbetter/motion-design（动效分类学 + Claude skill，README 与 SKILL.md 均 0 处提及 Codex、无媒体）、iDorgham/Ultimate-Design-Agent-Pack（设计 skill 合集，README 0 处提及 Codex、无 SKILL.md）。
 - **2026-11-29 新建候选、超范围 / 合集型暂缓**：Alfredvc/3dprint（3D 打印）、apps-m8/n8n-design-skills（n8n 工作流设计）、dodid/jlc-selector（PCB 元件选型）、pawang-dev/video-to-srt（视频转字幕）、prashantprakash-ai/youtube-transcript-learning-toolkit（YouTube 学习笔记）、yangbobo2021/experiment-workflow（实验设计流程）、tangmuguo/Grill_Me_For_GPT（设计访谈）、digeest/adept（软件工程 skill 框架）、alo-exp/design-skills（第三方设计 skill 库搬运合集）、superchaospc/haichiwang（美食吃播视频 skill，超范围）。
 - **hotskills.dev 补录线索暂缓**：GabrielBigardi/ui-icons-skill（2026-11-28 创建，12★，有预览图，但 README 0 处提及 Codex）、pritamux/ui-perspective-shots（2026-11-26 创建，47★，有参考图，但 README 0 处提及 Codex）、sergiobanhos/generate-icons（2026-11-26 创建，199★，4 张实拍示例图，但 README 与 SKILL.md 0 处提及 Codex、安装说明仅 Claude Code）、hackerlolord/roblox-shorts-skill-suite（2026-11-27 创建，Roblox Shorts skill，README 0 处提及 Codex、无媒体）、oil-oil/oil-slide（2026-11-27 创建，116★，提及 Codex，但 README 无媒体）、calavraian/democraft（2026-11-25 创建，提及 Codex 8 处，但 README 无媒体）、leisure-cat/ai-photo-poses（2026-11-25 创建，提及 Codex，但 README 无媒体、无 SKILL.md）、anthonylee991/showcase-your-skills-resume-designer（2026-11-26 创建，简历设计 skill，有示例图，但 README 0 处提及 Codex）、matheusmongarde/chicote（2026-11-25 创建，提及 Codex，但 README 无媒体）。
+
+- **2026-11-30 新建候选、无参考图 / 视频暂缓**：08meteor/design-taste-presentations（Taste Skill 品味转 PPT 演示 skill，提及 Codex，但 README 无媒体）、KACHI121/design-principles-skill（UI/UX 设计原则 skill，提及 Codex，但 README 无媒体）、Chaohaixiang/design-md-selector（设计参考筛选 skill，提及 Codex，但 README 无媒体）、shengbosun9-rgb/design-spec-guard（设计规范走查 skill，提及 Codex，但 README 无媒体）、HLZ2003/commercial-web-design（中文商业网站设计 skill，提及 Codex，但 README 无媒体）、RodrigoTimotheo1984/skills-motion-rodrigo（葡语 motion design skill，提及 Codex，但 README 无媒体）、onertipaday/digital-twin-skill（数字人对口型视频 skill，提及 Codex，但 README 无媒体）、liujiaxin2006/jax-handdraw-video（手绘讲解视频 skill，提及 Codex，但 README 无媒体）、JovenSoh/morigraph-skills（morigraph 记忆 / 文件 skill，提及 Codex，但 README 无媒体）、gabriel-course/editing-workflow（AI 视频剪辑 skill，提及 Codex，但 README 无媒体）、runapi-ai/ltx-video（LTX 视频 API skill，提及 Codex，但 README 唯一图片为 skills.sh 徽章）、wangsiyi7/kinetic-modern-web（现代 Web 动效 skill，提及 Codex，但 README 唯一图片为标题横幅 SVG）。
+- **2026-11-30 新建候选、仅流程示意图 / 无 README 暂缓**：growwithsafder/gws-web-and-apps-design-prompt-writer（网页 / App 设计提示词 skill，提及 Codex，但 README 唯一图片为流程示意图、无设计成品示例）；gg957685431-cmyk/ad-design-framework、ckw10299-gif/lumi-adventure-story-flow、Lama10-ai/lama10-plugin（均为 2026-11-30 创建，仓库无 README）。
+- **2026-11-30 新建候选、合集型或超范围暂缓**：VikasPatel22/agent-skills（生产级 skill 合集，未提及 Codex）、asispan/design-skills（138 个设计 skill 合集）、qminhhp/minhdigital-skills（越南语 skill 合集）、tk-jiguang/jiguang-ai-skills（极光电商图片 / 视频 skill 合集，6+ SKILL.md）、ominilin-cmyk/astrbot-image-studio（AstrBot 海报 / 生图 skill，面向 AstrBot 而非 Codex、README 无媒体）、tfeng7/Wechat-screenshot（微信截图归档 skill，超范围）、timongentzsch/mobile-sim（模拟器驱动工具，超范围）。
+- **2026-11-30 新建候选、未提及 Codex 暂缓**：amanj940/jarkos-motion-ui（动效 UI 引擎 skill，有 4 张截图，但 README 0 处提及 Codex）、Canni22/design-review-skill（界面评审 skill，仅 Claude Code、未提及 Codex）。
+- **hotskills.dev 补录线索、未提及 Codex 暂缓**：harusan-renzyu/handdrawing-skill（2026-11-28 创建，手绘 SVG 涂鸦 skill，有 7 张示例图与 demo GIF，但 README 与 SKILL.md 均 0 处提及 Codex）。
+- **X / 聚合站线索暂缓**：google-gemini/demolab 的 gemini-frontend-design（Google Gemini 团队官方前端设计 skill，2026-11-24 @_philschmid X 原帖宣布，demolab README 含 Codex 安装路径，但仓库 README 与 skill 目录均无参考图 / 视频，X 原帖截图直链未定位）；rahadexe/agent-video-editor（2026-11-29 创建，README 仅徽章图、无成品演示，继续暂缓）；GabrielBigardi/ui-icons-skill（2026-11-28 创建，有预览图，但 README 0 处提及 Codex，继续暂缓）。
 
 ## 发现源（只作线索，不当来源）
 

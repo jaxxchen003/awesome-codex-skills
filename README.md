@@ -4,7 +4,7 @@
 > 先聚焦 design，后续再扩到其他方向。
 > 仓库：https://github.com/jaxxchen003/awesome-codex-skills
 
-📊 **收录 skill：225** ｜ 🕐 **最后更新：2026-12-07** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
+📊 **收录 skill：233** ｜ 🕐 **最后更新：2026-12-08** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
 
 ---
 
@@ -62,14 +62,15 @@
 > 2026-12-05：本轮新增 10 条（#197 goop-design，网页设计；#205 douyin-science-video，生视频；均为 2026-12-04 新建；另补录 8 条：#198 untemplated-ui，网页设计，2026-12-03 创建；#206 blender-procedural-animation-skill，生视频，2026-12-03 创建；#199 artled、#200 animate-ink-landscapes、#201 reveal-ink-on-hover、#202 design-neoclassical-pages，均为网页设计，2026-12-02 新增；#203 ua-fonts-skill，网页设计，2026-12-01 创建；#204 drawio-design，网页设计，2026-11-29 创建；其中 #198、#206、#199、#203、#204 由 hotskills.dev feed 线索追溯到原作者后入库，#200–#202 由 web search 线索（aicrier 报道）追溯到原作者后入库）。GitHub Search 本轮 8 次查询共 30 个 2026-12-04 新建候选，核验后 2 条入库；其余 28 条因无参考图 / 视频、仅徽章 / 标题横幅 / logo 图、合集型、超范围、未提及 Codex 或无 SKILL.md / README 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 404×4 / 429×1，重试一次仍 404×5，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅已收条目的 logo-design-skill 报道、ref-to-pptx-skill 报道与 hallmark 评测、MengTo/Skills 新 playbooks 报道与 OpenAI API Migration skill 报道，无可追溯原作者的新条目）；MengTo/Skills 报道带出 animate-ink-landscapes、reveal-ink-on-hover、design-neoclassical-pages 三条补录。skills.sh 首页已取到（200，约 920KB，JS 渲染、静态 HTML 未见新条目）；agentsuses /new 仍 404；open-design.ai 首页已取到（200，约 287KB，未见新条目）；SkillsMP 连接失败，聚合站覆盖有缺口。hotskills.dev/new 已取到（200，约 319KB，静态 HTML 已改为 JS 渲染）；hotskills.dev feed.xml 已取到（200，最新至 2026-12-03，带出 untemplated-ui、blender-procedural-animation-skill、artled、ua-fonts-skill、drawio-design 五条补录与 page2video、reanimate、site-scroll-video、card-skill、4-quadrant、giky-api-visual-planner 六条暂缓线索）。abeerkhalique/design-critique-skill 2026-12-05 复查：README 仍 404，继续暂缓。
 > 2026-12-06：本轮新增 8 条（#207 glass-design-skills、#208 apple-design-skill、#209 reference-to-website，均为网页设计；#210 drawio-diagrams，网页设计补录；#211 video-editing-skill（premierecopilot）、#212 editai-skill、#213 scroll-video、#214 cine-director，均为生视频；其中 #207–#209、#211–#212 为 2026-12-05 新建，#210、#213 为 2026-12-04 创建，#214 为 2026-12-03 创建，均由 hotskills.dev feed 线索追溯到原作者后入库）。GitHub Search 本轮 8 次查询共 48 个 2026-12-05 新建候选，核验后 5 条入库；其余 43 条因无参考图 / 视频、仅示意图 / 图表、合集型、超范围、未提及 Codex 或无 README 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 404×1 / 429×4，重试一次仍 404×1 / 429×4，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅已收条目的 logo-design-skill 报道、ref-to-pptx-skill 报道与 hallmark 评测、glassmorphism 聚合页与 liquid-glass skill 报道，无可追溯原作者的新条目）。skills.sh 首页已取到（跟随 308 跳转后约 923KB，JS 渲染、静态 HTML 未见新条目）；agentsuses /new 仍 404；open-design.ai 首页已取到（200，约 287KB，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-12-04，带出 drawio-diagrams、scroll-video、cine-director 三条补录）。abeerkhalique/design-critique-skill 2026-12-06 复查：README 仍 404，继续暂缓。
 > 2026-12-07：本轮新增 11 条（#215 cinematic-slides、#218 aeolus-reel、#221 mosen-christmas-video-maker、#223 edpipe，均为生视频；#216 organic-social，生图；#217 antislopskill、#219 daedalus-deck、#220 gemini-frontend-design-pro、#222 ios-liquid-glass-design、#224 archproof，均为网页设计；均为 2026-12-06 新建；另补录 1 条：#225 domain-aware-product-research-skill，网页设计，2026-11-19 创建，由 web search 线索追溯到原作者后入库）。GitHub Search 本轮 7 次查询共 37 个 2026-12-06 新建候选，核验后 10 条入库；其余 27 条因无参考图 / 视频、仅徽章 / 标题横幅图、合集型、超范围、未提及 Codex 或无 README 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 403×5，重试一次仍 403，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅已收条目的 stageshow 报道、antigravity-codex-worker 与 OmniCAD-Skill 报道，无可追溯原作者的新条目）；另见 Cindyzhan1/domain-aware-product-research-skill 补录（stringers 报道 @DesignEggi 2026-11-20 X 原帖，X 原帖未直接定位，暂标 🟡）。skills.sh 首页已取到（200，约 917KB，JS 渲染、静态 HTML 未见新条目）；agentsuses /new 仍 404；open-design.ai 首页已取到（200，约 287KB，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-12-05，未带出可入库的设计类新条目；data2fig、pixelsmith、anima-prompting、splat-walkthrough 等 10 条线索均因未提及 Codex、无媒体或超范围暂缓，见“暂不收录”）。abeerkhalique/design-critique-skill 2026-12-07 复查：README 仍 404，继续暂缓。
+> 2026-12-08：本轮新增 8 条（#226 anti-ai-design、#227 slopscan，均为网页设计；#228 edumanim-video-skill、#229 apple-video-dna、#230 luxury-video-suite、#231 ai-video-editing-skills、#232 video-ad-skills、#233 Video-generation-skills，均为生视频；全部为 2026-12-07 新建）。GitHub Search 本轮 8 次查询共 35 个 2026-12-07 新建候选，核验后 8 条入库；其余 27 条因无参考图 / 视频、仅徽章 / 标题横幅图、合集型、超范围、未提及 Codex 或无 README 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 403×5，重试一次仍 403，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅已收条目的 hallmark、build-design 报道与 lowtouch.ai 前端设计 skill 聚合页，无可追溯原作者的新条目）；另见 lowtouch-ai/krithi-skills（2026-11-02 创建，11 个 skill 合集，非单 skill 仓库，暂缓，见“暂不收录”）。skills.sh 首页已取到（跟随 308 跳转后约 924KB，JS 渲染、静态 HTML 未见新条目）；agentsuses /new 仍 404；open-design.ai 首页已取到（200，约 287KB，未见新条目）；SkillsMP 连接失败（000），聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-12-05，未带出可入库的设计类新条目）。abeerkhalique/design-critique-skill 2026-12-08 复查：README 仍 404，继续暂缓。
 >
 ---
 
 ## 📑 目录
 
-- [🌐 网页设计](#-网页设计)（107）
+- [🌐 网页设计](#-网页设计)（109）
 - [🖼️ 生图](#️-生图)（15）
-- [🎬 生视频](#-生视频)（103）
+- [🎬 生视频](#-生视频)（109）
 - [🤝 参与方式](#-参与方式)
 - [⚠️ 免责声明](#️-免责声明)
 
@@ -884,6 +885,20 @@
 - **参考图**：调研页截图 https://github.com/user-attachments/assets/ccbe2bf4-25bd-43dc-a4e9-5b3e451512dc
 - **类型**：网页设计；调研型 skill（输出为可交互网页）
 - **备注**：补录：2026-11-19 创建，本轮由 web search 线索（stringers 报道）追溯到原作者后入库；X 原帖未直接定位，暂标 🟡。
+
+### 226. anti-ai-design — 拦住 AI 味网页：点名 19 种默认样式 🟡
+- **作者**：Brenneise
+- **仓库**：https://github.com/Brenneise/anti-ai-design（0★，MIT，2026-12-08 核验；创建 2026-12-07；`anti-ai-design/SKILL.md`）
+- **一句话**：不让 agent 交出千篇一律的 AI 味网页：点名 19 种默认样式并给出替代做法，先从真实参考定视觉方向再下手，支持 Claude Code / Codex / Grok Build。
+- **参考图**：同一需求两次出图前后对比 https://raw.githubusercontent.com/Brenneise/anti-ai-design/main/docs/coffee-before-after.png
+- **类型**：代码生成（设计规则 + 审校，不调图片模型）
+
+### 227. slopscan — 代码里的 AI slop 扫描仪：66 处问题一键清理 🟡
+- **作者**：andriiafanasiev
+- **仓库**：https://github.com/andriiafanasiev/slopscan（0★，MIT，2026-12-08 核验；创建 2026-12-07；`skills/frontend-deslop/SKILL.md`）
+- **一句话**：确定性检测器 + agent skill：找出 React / Next.js / Tailwind 代码里的 AI slop（派生状态、effect 里取数等），不改行为清理干净，支持 Codex。
+- **参考图**：演示动图 https://raw.githubusercontent.com/andriiafanasiev/slopscan/main/docs/slopscan-demo.gif
+- **类型**：代码生成（静态检测 + 清理，不调图片模型）
 
 ---
 
@@ -1799,6 +1814,48 @@
 - **参考图**：演示 GIF https://raw.githubusercontent.com/organicmanan/edpipe/main/docs/demo.gif
 - **类型**：代码生成（Manim 程序化动画，不调视频模型）
 
+### 228. edumanim-video-skill — 脚本变 Manim 教学视频：句级时间锁 + 韩英字幕 🟡
+- **作者**：LeeJaeHu
+- **仓库**：https://github.com/LeeJaeHu/edumanim-video-skill（0★，MIT，2026-12-08 核验；创建 2026-12-07；`skills/edumanim-video/SKILL.md`）
+- **一句话**：脚本或任意主题变成 Manim CE 教学视频（16:9）或竖版 Shorts：句级时间锁、韩英字幕、免费 TTS 旁白与视觉 QA 联系表，支持 Codex。
+- **参考图**：16:9 QA 联系表示例 https://raw.githubusercontent.com/LeeJaeHu/edumanim-video-skill/main/examples/qa_sheet_16x9.png
+- **类型**：代码生成（Manim 程序化动画，不调视频模型）
+
+### 229. apple-video-dna — 198 页拆解 12 支 Apple 产品片的方法论 🟡
+- **作者**：SuryaThakur999
+- **仓库**：https://github.com/SuryaThakur999/apple-video-dna（0★，MIT，2026-12-08 核验；创建 2026-12-07；`skills/apple-video-dna/SKILL.md`）
+- **一句话**：198 页逐帧拆解 12 支 Apple 产品片的方法论做成 skill：词卡、三段 UI 小品、参数栈与结尾卡，免费工具本地出片，支持 Codex。
+- **参考图**：15 秒工作流输出动图 https://raw.githubusercontent.com/SuryaThakur999/apple-video-dna/main/assets/hero.gif
+- **类型**：代码生成（HTML / FFmpeg 渲染，不调视频模型）
+
+### 230. luxury-video-suite — 轻奢口播精剪 + 4 套爆款封面 🟡
+- **作者**：ante988
+- **仓库**：https://github.com/ante988/luxury-video-suite（0★，MIT，2026-12-08 核验；创建 2026-12-07；`skills/luxury-talking-head-editor/SKILL.md`、`skills/viral-cover-maker/SKILL.md`）
+- **一句话**：轻奢口播全自动精剪（去气口、动效字幕、香槟金要点卡、Remotion / FFmpeg 分镜渲染）+ 4 套爆款封面，兼容 Gemini / Codex / Claude Code 等多宿主。
+- **参考图**：4 套封面合集 https://raw.githubusercontent.com/ante988/luxury-video-suite/main/assets/showcase_4_covers.jpg
+- **类型**：代码 + 模型混合（精剪代码渲染，封面模型生图）
+
+### 231. ai-video-editing-skills — 8 个视频剪辑 skill：按风格剪片并逐帧质检 🟡
+- **作者**：nikhilbhima
+- **仓库**：https://github.com/nikhilbhima/ai-video-editing-skills（0★，MIT，2026-12-08 核验；创建 2026-12-07；`skills/match-cut/SKILL.md` 等 8 个 skill）
+- **一句话**：8 个视频剪辑 skill：talk clips、product films、match cuts、screen demos、paper collage 等，agent 按风格剪片、配乐并逐帧质检，支持 Codex。
+- **参考视频**：match-cut 演示 https://github.com/nikhilbhima/ai-video-editing-skills/releases/download/examples/match-cut-circles.mp4
+- **类型**：代码 + 模型混合（Remotion / FFmpeg 剪辑，镜头可走 Veo / Kling / Nano Banana 等模型）
+
+### 232. video-ad-skills — 23 种短视频广告格式各成一个 skill 🟡
+- **作者**：Jett-Code
+- **仓库**：https://github.com/Jett-Code/video-ad-skills（0★，MIT，2026-12-08 核验；创建 2026-12-07；`skills/claymation-video/SKILL.md` 等 23 个 skill）
+- **一句话**：23 种短视频广告格式各成一个 skill：UGC、黏土动画、播客切片、解说等，一句话下单、审脚本、拿完成片，镜头走 Seedance 生成，支持 Codex。
+- **参考视频**：黏土动画演示 https://raw.githubusercontent.com/Jett-Code/video-ad-skills/main/assets/videos/claymation.mp4
+- **类型**：代码 + 模型混合（Seedance 生视频 + FFmpeg 剪辑）
+
+### 233. Video-generation-skills — 榜单视频代码渲染：瑞士风排名数字 + 规格芯片 🟡
+- **作者**：Anniket074
+- **仓库**：https://github.com/Anniket074/Video-generation-skills（0★，MIT，2026-12-08 核验；创建 2026-12-07；`video-generation-skill-for-Ranking-videos/SKILL.md`、`ink-wash-style/SKILL.md`）
+- **一句话**：把“Top N 产品 + 预算”榜单做成代码渲染视频：瑞士风排名数字、数据故事规格芯片与编辑 framing，另含水墨风解说 skill，支持 Codex。
+- **参考图**：榜单卡片成品帧 https://raw.githubusercontent.com/Anniket074/Video-generation-skills/main/docs/card-layout.png
+- **类型**：代码生成（Remotion 代码渲染，不调视频模型）
+
 ---
 
 ## 暂不收录（已查到，缺源头或未核验）
@@ -2002,6 +2059,10 @@
 - **AlGrade/climbing-holds-from-photos、topkoa/scad-studio**（创建 2026-12-06）：3D 打印方向，超出网页设计 / 生图 / 生视频范围，暂不入库。
 - **zhangdongming0607/video-to-summary、yuziyan2006-ctrl/video-evidence、fuxingqiang-png/freediving-video-analysis、clipy-recorder/codex-screen-recorder**（创建 2026-12-06）：视频转写 / 取证 / 分析 / 录屏工具，非设计生成，暂不入库。
 - **MrN1ceGuy/walk-the-flow、YannVanneth/one-agents-skills、abdulaaly/system-design-primer、mr-nitin8000/team-skill、synt2x/apk-starter-pack、zakeyhizem/pre-launch-audit-skill、Shakebakentake/youtube-growth-skill、ARBOR69/design-research-hub、Astec-code/claude-video-skills、babaprobado-bit/social-media-studio-plugin-pack、dirty1234dirty-dev/metis-foundry、pwr-bxn/checklist-website、ideasglow/ideasglow-studio、reubenamuzu/exam-prep-kit**（创建 2026-12-06 或 hotskills.dev feed）：开发 / 审计 / 研究 / 考试等非设计方向，或无 README、无媒体，暂不入库。
+- **2026-12-07 新建候选、无参考图 / 视频暂缓**：Justin-sky/experience-engine-skill（游戏设计宪法 skill，提及 Codex，但仓库无媒体且为游戏设计、超范围）、Yonne819/harry-potter-canon-skill（哈利·波特设定检索 skill，提及 Codex，SKILL.md 已核验，但仓库无媒体且超范围）、yangshuai990529/apple-design-skill（Apple HIG UI 评审 skill，提及 Codex，SKILL.md 已核验，但仓库无媒体）、Deorbiting/scenes-skill（scenes.design 动效渲染 skill，提及 Codex，SKILL.md 已核验，但仓库无媒体）、gunU01/design-reference-finder（品牌与海报参考检索 skill，提及 Codex，但仓库无媒体）、Gamttae/agent-skill-design-audit（HTML 页设计审计 skill，提及 Codex，SKILL.md 已核验，但仓库无媒体）、drydraft/feishu-base-ux-design（飞书 Base UX 设计 skill，提及 Codex，SKILL.md 已核验，但仓库无媒体）、Amrsh007/design-craft（35 套多页设计系统 skill，提及 Codex，SKILL.md 已核验，但仓库无媒体）、ashel-wang/lanhu-design-mcp（蓝湖设计稿转代码 MCP + skill，提及 Codex，SKILL.md 已核验，但仓库无媒体）、syamsulmj/video-editor-skills（短视频剪辑 skill，提及 Codex，但仓库无媒体）、MerLin-yi/douyin-video-analysis-skill（抖音视频分析 skill，提及 Codex，但仓库无媒体且为分析类、非生成）、FFFxueGawaine/wyseduavi（考研数学讲题视频风格库，提及 Codex，SKILL.md 已核验，但仓库无媒体）、smartworldarafath/Video_Skill_for_Claude（代码渲染电影解说 skill，提及 Codex，README 唯一 mp4 字样仅为命令行示例路径、无成品演示）、chatipy/kinocraft（视频剪辑 skill，提及 Codex，根目录 SKILL.md 已核验，README 唯一 mp4 字样仅为代码示例、无成品演示）、DannyLoyal/code-history-video（历史视频程序化制作 skill，提及 Codex，根目录 SKILL.md 已核验，README 唯一 mp4 字样仅为命令行示例路径、无成品演示）、Berlin070777/bilibili-summary-skill（B 站视频总结 skill，提及 Codex，SKILL.md 已核验，但仓库无媒体且为总结类、超范围）、zangqingyao/collab-skills（跨窗口协作 skill，提及 Codex，但仓库无媒体且非设计方向）、Samobranka-AI/claude-skills-ru（俄语 Claude skills 合集，提及 Codex，但仓库无媒体）、greglum/skills（review / design / motion / film 等多 skill 合集，提及 Codex，但仓库无媒体）、aidevlib/aidevlib（界面设计规范与动效标准资料库，提及 Codex，但仓库无媒体）。
+- **2026-12-07 新建候选、仅徽章 / 标题横幅图暂缓**：renderra-art/plugins（视频广告配音与字幕插件，提及 Codex，README 图片仅标题横幅与安装按钮、无成品演示）、Ferryyer/sjtu-canvas-review（课程复习网页 skill，README 0 处提及 Codex、唯一图片为 skills.sh 徽章，且超范围）。
+- **2026-12-07 新建候选、有媒体但未提及 Codex 暂缓**：delbingeorge/motion-design-skill（Apple 风 feature-reel 动效 skill，README 有演示视频与缩略图，但全文 0 处提及 Codex）。
+- **2026-12-07 新建候选、合集型 / 超范围暂缓**：AIMetaPhD/agent-studio-oss（skill 定义工作台，提及 Codex，README 有工作台截图，但属元 skill 工具、非设计 skill 本身）、tamtom/system-design-coach（系统设计决策教练 skill，提及 Codex，但仓库无媒体且为架构学习、超范围）、angwuhephzibah-lab/claude-motion-graphics-tool（动效 skill，README 仅 175 字、0 处提及 Codex 且无媒体）、bittsync628/snowboard-video-coach（单板滑雪逐帧技术教练 skill，提及 Codex，SKILL.md 已核验，但属运动教练、超范围）、lowtouch-ai/krithi-skills（web search 线索，2026-11-02 创建，11 个 skill 合集，含 frontend-design，非单 skill 仓库，暂缓）。
 
 ## 发现源（只作线索，不当来源）
 

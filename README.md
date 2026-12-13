@@ -4,7 +4,7 @@
 > 先聚焦 design，后续再扩到其他方向。
 > 仓库：https://github.com/jaxxchen003/awesome-codex-skills
 
-📊 **收录 skill：290** ｜ 🕐 **最后更新：2026-12-13** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
+📊 **收录 skill：308** ｜ 🕐 **最后更新：2026-12-14** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
 
 ---
 
@@ -72,14 +72,17 @@
 >
 > 2026-12-13：本轮新增 12 条（#279 web-design-director、#280 design-craft、#281 deep-dive、#284 presentation-design，均为网页设计；#285 starry-graphic-design、#286 carousel-skill，均为生图；#287 sampler-breakdown、#288 product-motion-director、#289 drawing-timelapse、#290 blender-cinematic-loops，均为生视频；以上 10 条为 2026-12-12 新建。另补录 2 条网页设计：#282 no-slop-ui 创建于 2026-03-30、#283 design-skill-lab 创建于 2026-09-21，均于 2026-12-12 推送，由 web search 线索追溯到原作者后入库）。GitHub Search 本轮 10 次查询共 42 个 2026-12-12 新建候选，核验后 10 条入库；其余 32 条因无参考图 / 视频、合集型、超范围、未提及 Codex 或无 README 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 404×4 / 429×1，重试一次仍 404×5，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅已收 unslop 报道与 no-slop-ui、design-skill-lab 两条补录线索，无可追溯原作者的新条目）。skills.sh 首页已取到（200，约 924KB，JS 渲染、静态 HTML 未见新条目）；agentsuses /new 仍 404；open-design.ai 首页已取到（200，约 344KB，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-12-10，无新线索）。abeerkhalique/design-critique-skill 2026-12-13 复查仍在暂缓名单，继续暂缓。
 >
+> 2026-12-14：本轮新增 18 条（#291 design-fidelity、#292 ai-agent-skill-ui-design-review、#293 DesignDNA、#294 designer、#295 nibbo-ui、#296 tweenprint、#297 ruby-orbit，均为网页设计；#300 video-meme-search、#301 shorts-kejadian-nyata、#302 viet-story-video、#303 pet-body-language、#304 framecraft、#305 remake-everything、#306 lively-animation、#307 surreal-papercut，均为生视频；以上 15 条为 2026-12-13 新建。另补录 3 条：#298 glowup-ui 网页设计，2026-10-28 创建、2026-12-13 推送，由 web search 线索追溯到原作者后入库；#299 paper-shadowbox 网页设计，2026-12-10 创建；#308 hometown-arc-film 生视频，2026-12-12 创建，后两者由 hotskills.dev feed 线索追溯到原作者后入库）。GitHub Search 本轮 10 次查询共 42 个 2026-12-13 新建候选，核验后 15 条入库；其余 27 条因无参考图 / 视频、仅吉祥物 / logo 图、合集型、超范围、未提及 Codex 或无 README 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 404×5，重试一次仍 404×5，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅已收 impeccable、no-slop-ui、icon-design、unslop 报道与 glowup-ui、pixelbuilder-building-design 两条线索，无可追溯原作者的新条目）；pixelbuilder-building-design 因 README 无参考图 / 视频暂缓。skills.sh 首页已取到（200，约 926KB，JS 渲染、静态 HTML 未见新条目）；agentsuses /new 仍 404；open-design.ai 首页已取到（200，约 344KB，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-12-12，带出 hometown-arc-film、paper-shadowbox 两条补录）。abeerkhalique/design-critique-skill 2026-12-14 复查仍在暂缓名单，继续暂缓。
+>
+>
 
 ---
 
 ## 📑 目录
 
-- [🌐 网页设计](#-网页设计)（135）
+- [🌐 网页设计](#-网页设计)（144）
 - [🖼️ 生图](#️-生图)（22）
-- [🎬 生视频](#-生视频)（133）
+- [🎬 生视频](#-生视频)（142）
 - [🤝 参与方式](#-参与方式)
 - [⚠️ 免责声明](#️-免责声明)
 
@@ -1096,6 +1099,71 @@
 - **一句话**：PowerPoint 演示设计 skill：24 种版式覆盖项目结构、对比、流程、数据、计划与结论，附图表、排版与间距指导，支持 Codex。
 - **参考图**：结构类版式示例 https://raw.githubusercontent.com/TC0110/presentation-design/main/references/structure.png
 - **类型**：代码生成（演示版式设计）
+
+### 291. design-fidelity — 量着参考图做 UI：逐层搭建再对照验收 🟡
+- **作者**：ArturKamnev
+- **仓库**：https://github.com/ArturKamnev/design-fidelity（0★，MIT，2026-12-14 核验；创建 2026-12-13；`skills/design-fidelity/SKILL.md`）
+- **一句话**：Agent Skill：让 coding agent 先测量 UI 参考图、逐层搭建每个视觉层，交付前再对照参考图验收，支持 Codex、Claude Code、Cursor 等。
+- **参考图**：对照验收示例图 https://raw.githubusercontent.com/ArturKamnev/design-fidelity/main/evals/results/b/compare.jpg
+- **类型**：设计规则（参考图测量与视觉验收）
+
+### 292. ai-agent-skill-ui-design-review — UI 设计评审守门员：四宽度双主题像素级检查 🟡
+- **作者**：Mhrnqaruni
+- **仓库**：https://github.com/Mhrnqaruni/ai-agent-skill-ui-design-review（0★，MIT，2026-12-14 核验；创建 2026-12-13；`skills/ui-design-review/SKILL.md`）
+- **一句话**：UI 设计评审与视觉 QA skill：4 种宽度 × 2 种主题检查、像素测量、盲评与修复验证，附 76,000 词手册，支持 Codex、Claude Code、Cursor。
+- **参考图**：评审前后对比图 https://raw.githubusercontent.com/Mhrnqaruni/ai-agent-skill-ui-design-review/main/assets/before-after.png
+- **类型**：设计规则（UI 评审与视觉 QA）
+
+### 293. DesignDNA — 本地网页设计图库：收藏审美、组合配色排版再导出 🟡
+- **作者**：Yuuze2
+- **仓库**：https://github.com/Yuuze2/DesignDNA（0★，许可证未声明，2026-12-14 核验；创建 2026-12-13；`skill/design-dna/SKILL.md`）
+- **一句话**：运行在本机的个人网页设计图库：保存网址、比较不同设计，单独收藏配色、字体或按钮，再把组合交给 Codex，或导出 HTML、CSS 与 Design Tokens 跨项目复用。
+- **参考图**：设计图库界面 https://raw.githubusercontent.com/Yuuze2/DesignDNA/main/docs/gallery.png
+- **类型**：设计工具（本地设计图库 + Codex Skill 导出）
+
+### 294. designer — 跨媒介设计技能：界面、海报、展陈网页与演示 🟡
+- **作者**：pcchbdhwu
+- **仓库**：https://github.com/pcchbdhwu/designer（0★，MIT，2026-12-14 核验；创建 2026-12-13；`SKILL.md`）
+- **一句话**：跨媒介设计 skill：拆解参考图、比较两种构图，把“好看一点”变成可验收要求，覆盖 UI、网页、海报、演示文稿与视频剪辑，支持 Codex 与 Antigravity。
+- **参考图**：双通道示波器工作台样张 https://raw.githubusercontent.com/pcchbdhwu/designer/main/assets/app-ui.png
+- **类型**：设计规则（构图比较与验收标准）
+
+### 295. nibbo-ui — 166+ 交互组件的设计系统：CLI 与 MCP 接入 🟡
+- **作者**：ntu-zjy
+- **仓库**：https://github.com/ntu-zjy/nibbo-ui（0★，MIT，2026-12-14 核验；创建 2026-12-13；`SKILL.md`）
+- **一句话**：UI 设计风格与 166+ 交互组件库：通过 Agent Skill、nibbo-cli 与远程 MCP 给 Codex 等工具一套真实设计系统，让站点跳过通用 AI 模板。
+- **参考图**：YINWU 印刷厂案例站 https://raw.githubusercontent.com/ntu-zjy/nibbo-ui/main/assets/yinwu-1440.jpg
+- **类型**：设计工具（设计系统 + 组件库 + MCP）
+
+### 296. tweenprint — UI 录屏变可编辑 CSS 关键帧 + 并排回放 🟡
+- **作者**：antares-ethan
+- **仓库**：https://github.com/antares-ethan/tweenprint（0★，MIT，2026-12-14 核验；创建 2026-12-13；`skills/tweenprint/SKILL.md`）
+- **一句话**：动效设计 skill 与本地 CLI：把一段 UI 录屏转成可编辑的 CSS 关键帧，并生成并排回放对照原录屏，支持 Codex 等 Agent。
+- **参考图**：录屏转关键帧演示 https://raw.githubusercontent.com/antares-ethan/tweenprint/main/docs/demo-en.gif
+- **类型**：代码生成（CSS 关键帧提取与回放）
+
+### 297. ruby-orbit — 绯晶星轨：幻灯、网页、游戏 UI 与 PDF 设计技能 🟡
+- **作者**：KomariF
+- **仓库**：https://github.com/KomariF/ruby-orbit（1★，MIT，2026-12-14 核验；创建 2026-12-13；`SKILL.md`）
+- **一句话**：Codex 设计技能「绯晶星轨」：以白场、冰晶、石榴红切面、细线断环与双语排版组织 PPT、前端、游戏 UI 和 PDF，含原创晶体 SVG、交互示例与可编辑模板。
+- **参考图**：绯晶星轨主界面 https://raw.githubusercontent.com/KomariF/ruby-orbit/main/preview.png
+- **类型**：代码生成（SVG 与模板化版式设计）
+
+### 298. glowup-ui — 老应用 UI 改版：保路由、内容与行为的视觉升级 🟡
+- **作者**：avivgerz-hue
+- **仓库**：https://github.com/avivgerz-hue/glowup-ui（22★，MIT，2026-12-14 核验；创建 2026-10-28；`skills/glowup-ui/SKILL.md`）
+- **一句话**：前端设计 skill：改进已有 Web 应用的构图、排版、导航与共享组件，同时保留路由、内容、数据与行为，附改版前后截图检查，支持 Codex、Claude Code 等。
+- **参考图**：桌面端改版示例 https://raw.githubusercontent.com/avivgerz-hue/glowup-ui/main/assets/marketing/hero-desktop.png
+- **类型**：代码生成（前端 UI 改版实现）
+- **备注**：补录：2026-10-28 创建、2026-12-13 推送 v0.1.2，本轮由 web search 线索追溯到原作者后入库；X 原帖未定位，暂标 🟡。
+
+### 299. paper-shadowbox — 一张照片变 8 层 3D 发光纸雕灯箱 🟡
+- **作者**：celesteimnskirakira
+- **仓库**：https://github.com/celesteimnskirakira/paper-shadowbox（7★，MIT，2026-12-14 核验；创建 2026-12-10；`skills/paper-shadowbox/SKILL.md`）
+- **一句话**：Agent Skill：把风景照片拆成 8 层透明纸雕切图，单个 HTML 文件用纯 CSS 3D 叠成带 LED 灯轨与背光的胡桃木灯箱，可离线打开，支持 Codex。
+- **参考图**：富士山纸雕灯箱成品 https://raw.githubusercontent.com/celesteimnskirakira/paper-shadowbox/main/assets/scenes/fuji/source-front.jpg
+- **类型**：模型生图 + 代码生成（Nano Banana 切图 + CSS 3D 灯箱）
+- **备注**：补录：2026-12-10 创建，本轮由 hotskills.dev feed 线索追溯到原作者后入库；X 原帖未定位，暂标 🟡。
 
 ---
 
@@ -2277,6 +2345,70 @@
 - **参考视频**：Undertow 循环演示 https://github.com/amirmushichge/blender-cinematic-loops/releases/download/v1.0.0/undertow.mp4
 - **类型**：代码生成（Blender 程序化场景渲染）
 
+### 300. video-meme-search — 给中文口播挑表情包：热榜单图按笑点选 GIF 🟡
+- **作者**：chenfeiyu01
+- **仓库**：https://github.com/chenfeiyu01/video-meme-search（0★，许可证未声明，2026-12-14 核验；创建 2026-12-13；`SKILL.md`）
+- **一句话**：中文表情包 Skill：先看单图热榜，再按笑点为口播逐句选图，保存 GIF、入点、理由和出处，也可独立运行 Python 脚本，支持 Codex 与 Claude Code。
+- **参考图**：表情包挑选示例画廊 https://raw.githubusercontent.com/chenfeiyu01/video-meme-search/main/examples/gallery.png
+- **类型**：设计工具（口播配图挑选与出处记录）
+
+### 301. shorts-kejadian-nyata — 印尼真实事件竖屏新闻 Shorts：本地渲染器 + 帧审计 🟡
+- **作者**：pandu926
+- **仓库**：https://github.com/pandu926/shorts-kejadian-nyata（0★，许可证未声明，2026-12-14 核验；创建 2026-12-13；`SKILL.md`）
+- **一句话**：Codex Skill 与本地渲染器：做印尼语竖屏新闻短片，含工作脚本、渲染器、混音、十种特效与 19 幕演示工程，逐帧审计接缝。
+- **参考图**：参考视频与重渲染对照 https://raw.githubusercontent.com/pandu926/shorts-kejadian-nyata/main/references/banding.jpg
+- **类型**：代码生成（Python + FFmpeg 本地渲染）
+
+### 302. viet-story-video — 越南语故事讲解片：动画、地图与同步字幕 🟡
+- **作者**：thanhpham1108
+- **仓库**：https://github.com/thanhpham1108/viet-story-video（0★，MIT，2026-12-14 核验；创建 2026-12-13；`skills/viet-story-video/SKILL.md`）
+- **一句话**：Codex Skill：从资料或主题出发做越南语讲解电影，配套构建器生成动画、VieNeu 配音、音乐与同步字幕，导出 1080p MP4，附五种题材样例。
+- **参考图**：样片预览动图 https://raw.githubusercontent.com/thanhpham1108/viet-story-video/main/media/preview.gif
+- **类型**：代码生成 + 模型配音（动画构建 + VieNeu 语音）
+
+### 303. pet-body-language — 宠物身体语言科普片：家庭视频变慢放解读电影 🟡
+- **作者**：aglitskaya07
+- **仓库**：https://github.com/aglitskaya07/pet-body-language（0★，许可证未声明，2026-12-14 核验；创建 2026-12-13；`SKILL.md`）
+- **一句话**：专为带 Video Understanding 的 Codex：把猫狗的家庭视频剪成个人科普电影，常速播放后慢放回看动作，解释哪些身体语言版本能被录像验证。
+- **参考图**：《布尔卡在显微镜下》封面 https://raw.githubusercontent.com/aglitskaya07/pet-body-language/main/examples/cover.jpg
+- **类型**：模型理解 + 代码剪辑（视频理解选段与成片）
+
+### 304. framecraft — 端到端视频制作：产品片、UI Reel 与技术质检 🟡
+- **作者**：qinghui316
+- **仓库**：https://github.com/qinghui316/framecraft（0★，MIT，2026-12-14 核验；创建 2026-12-13；`SKILL.md`）
+- **一句话**：Agent Skill：把产品录屏、旁白与出镜素材做成剪辑成片，覆盖产品宣传、UI Reel、长讲解与出镜包装，含立体声混音与技术 QC，支持 Codex。
+- **参考图**：31.6 秒发布片演示 https://raw.githubusercontent.com/qinghui316/framecraft/main/assets/exemplars/framecraft-every-frame/hero.gif
+- **类型**：代码生成（剪辑、Blender 渲染与混音）
+
+### 305. remake-everything — 任意镜头 3D 重拍：逐帧重建后再飞出画面 🟡
+- **作者**：flowith-ai
+- **仓库**：https://github.com/flowith-ai/remake-everything（0★，MIT，2026-12-14 核验；创建 2026-12-13；`skills/remake-everything/SKILL.md`）
+- **一句话**：Skill 与工具集：把电影、动漫或游戏片段逐帧在 3D 里重建，原片与重拍上下对照证明，再让镜头离开原机位飞行，或导入 Blender、Unity 等继续用，支持 Codex。
+- **参考图**：Apple 1984 广告 3D 重拍 https://raw.githubusercontent.com/flowith-ai/rebuilding-1984/main/docs/media/hero.webp
+- **类型**：代码生成（3D 场景重建与重拍）
+
+### 306. lively-animation — 纯代码角色动画：迪士尼 12 原则拆成帧数与物理量 🟡
+- **作者**：ayggdrasil
+- **仓库**：https://github.com/ayggdrasil/lively-animation（0★，MIT，2026-12-14 核验；创建 2026-12-13；`SKILL.md`）
+- **一句话**：无图片素材、只用代码做有弹性与节奏的角色动画：把迪士尼动画 12 原则拆成帧数与物理数值交给 Agent，支持 Claude Code 与 Codex。
+- **参考图**：有无 skill 对照动画 https://raw.githubusercontent.com/ayggdrasil/lively-animation/main/samples/side-by-side.gif
+- **类型**：代码生成（纯代码角色动画）
+
+### 307. surreal-papercut — 超现实剪纸动画：手绘变形 + 可运行 Canvas 演示 🟡
+- **作者**：yeniwu46-max
+- **仓库**：https://github.com/yeniwu46-max/surreal-papercut（0★，许可证未声明，2026-12-14 核验；创建 2026-12-13；`SKILL.md`）
+- **一句话**：面向 Codex 的中文动画创作技能：手绘式变形与纸片剪贴，附可独立运行的 Canvas 绘制工具，示例《月牙猫》逐帧由场景代码绘制。
+- **参考图**：《月牙猫》六秒循环 https://raw.githubusercontent.com/yeniwu46-max/surreal-papercut/main/media/moon.gif
+- **类型**：代码生成（Canvas 逐帧剪纸动画）
+
+### 308. hometown-arc-film — 家乡圆弧宣传片：20 秒 37 镜、每镜都在动 🟡
+- **作者**：luvio-arlan
+- **仓库**：https://github.com/luvio-arlan/hometown-arc-film（13★，MIT，2026-12-14 核验；创建 2026-12-12；`SKILL.md`）
+- **一句话**：城市宣传片 skill：把一座城拆成 37 个本地人一眼认出的物件，统一大圆弧构图、精确到帧的 20 秒硬切节奏，附《吉林·咫尺万象》完整范例与全部提示词，支持 Codex 等 Agent。
+- **参考图**：吉林宣传片开场动图 https://raw.githubusercontent.com/luvio-arlan/hometown-arc-film/main/assets/opening.gif
+- **类型**：模型生成（Nano Banana 静帧 + 图生视频）
+- **备注**：补录：2026-12-12 创建，本轮由 hotskills.dev feed 线索追溯到原作者后入库；X 原帖未定位，暂标 🟡。
+
 ---
 
 ## 暂不收录（已查到，缺源头或未核验）
@@ -2514,6 +2646,10 @@
 - **2026-12-12 新建候选、无参考图 / 视频暂缓**：Parthawe/designwhich-design-system（设计系统 starter，提及 Codex，但 README 无媒体）、sheawilson0/shea-design（个人设计品味 skill，无媒体）、beber88/skill-atlas（129 skill 合集，无媒体）、azhe411/design-craft（审美精修 skill，提及 Codex，但 README 无媒体）、SynDepTrai/dung-video-skill（越南语视频 skill，无媒体）、ch583203-sys/ai-video-skill（一句话电影短片 skill，无媒体）、s3214888/travel-beat-sync-video（旅游卡点 MV skill，无媒体）、AndersonLeoni/arsenal-de-skills-ia（10 内容 skill 合集，无媒体）、Tin60giay/slide-template-studio（PPT 模板 skill，无媒体）、Usman009990/openanimate（动画视频 skill，无媒体）、ZitsarSD/ugc-creative-director（UGC 广告导演 skill，无媒体）、lilinlin0606/pixel-music-mv（像素剧情 MV skill，无媒体）。
 - **2026-12-12 新建候选、未提及 Codex 暂缓**：RuzbehSF/KINETIQ（UI 动效 skill，README 0 处提及 Codex、无媒体）、Phantom-Con-Artist/unparalleled-motion-design（动效视频 skill，有演示 GIF，但 README 0 处提及 Codex）、gvastethecreator/motion-design-skill（动效设计 skill，有示例图，但 README 0 处提及 Codex）、ojeshfr/design-skill（Claude Code 设计 skill，README 0 处提及 Codex、无媒体）、dunos-hub/web-design-archive（网页动效 skill，README 0 处提及 Codex、无媒体）、shafee05/skill-webcraft-atelier（高端网站 skill，README 0 处提及 Codex、无媒体）、Dev-Axo/star-chart（动画网站仓库星图，README 0 处提及 Codex、无媒体）。
 - **2026-12-12 新建候选、合集型 / 超范围 / 无 README 暂缓**：darphee1025/digital-ic-skills（数字 IC 设计 skill，超范围）、zrj0712/antigravity-codex（Antigravity×Codex 桥接，超范围）、Corele-one/pcb-artwork（装饰性 PCB 设计，超范围）、sovenov/rust_win_skills（Rust Windows 原生 UI，超范围）、TerryKEKE/native-app-ui（原生 App UI skill，超范围）、kirukireuben20-gif/ui-ux-pro-max（无 README）、Clipform/claude-skills（表单商业 skill，超范围）、SnapSnap-LLC/awesome-gpt-6-3-astra-videos（商业 Launchry 合集）、DemerzelWang/atelier（5 个视觉方向 skill，README 仅手册图与标志图、无成品演示）、RiseMore-AI/test-run（Playwright 测试录制，超范围）、Zhangyiming666/media-companion（看视频问答 skill，超范围）、PixelpathStudio/docslink（文档追踪链接，超范围）、QiushanHuang/CaramelCat（像素桌宠 App，超范围）。
+
+- **2026-12-13 新建候选、无参考图 / 视频暂缓**：Evil-Cookie/Frontend-Design-Pro-skill（前端设计 skill，提及 Codex，但 README 无媒体）、luzanovdm/web-design-review（视觉 UX 审计 skill，无媒体）、luzanovdm/ios-design-awards（iOS 设计评审 skill，无媒体）、Pareash/logo-design-skill（logo 设计 skill，无媒体）、eric831017/short-video-skill（长录影剪短影音 skill，无媒体）、BrookKoon/tongyong-koubo-jianji-moban（口播剪辑模板，无媒体）、xingyun7842/xignyun-product-video-studio（产品片 skill，README 仅一行、无媒体）、MoreiraP12/previously-on（仓库讲解视频 skill，仅 logo 图）、chhatramani01/explainer-video-skill（无 README）、zpp520-freeman/pixelbuilder-building-design（Minecraft 建筑设计 skill，web search 线索，README 无媒体）。
+- **2026-12-13 新建候选、未提及 Codex 暂缓**：NHTanvir/design-engineering-skills（UI 设计工程 skill，README 0 处提及 Codex、无媒体）、NHTanvir/design-vocabulary-skill（设计词汇 skill，README 0 处提及 Codex、无媒体）、NHTanvir/ai-video-skill（FFmpeg 产品片 skill，有示例图，但 README 0 处提及 Codex）、jiaweing/skills（clean-ui 与 logo 两个 Claude skill，有示例图，但 README 0 处提及 Codex）、nantian721/nantian-video-skills（视频 skill 样片画廊合集，README 0 处提及 Codex）、fulln/cinevlog-agent（旅行视频自动剪辑，hotskills.dev 线索，README 0 处提及 Codex、无媒体）。
+- **2026-12-13 新建候选、合集型 / 超范围 / 仅吉祥物图暂缓**：ai4icer/ic-design-agent-skills（IC 设计 skill，超范围）、zooperfun/turtleneck（设计评审 skill，仅吉祥物图、无成品演示）、suzhiboy/agent-skills-fieldguide（16 skill 指南合集）、TahashiburRahman/astra-6-3-skills（207 skill 合集）、yegnon19-sys/Skills-（README 仅标题）、pollenetpixels/plantmorph-agents（景观植物 3D 连接器，超范围）、Eidolve/ars-inveniendi（研究方法 skill，超范围）、later0978-sys/video-brief（视频转录摘要，超范围）、MopicMP/research-skills（研究型 skill 合集）、ideagrasp/idea-grasp-marketplace（创意工具市场合集）、rafidahad/Illustrative-Study-in-Bangla（学习脚本 skill，超范围）、supart/ty-bilibili-studio（B 站投稿助手，超范围）、HoneyMeta/ai-danmaku-generator（AI 弹幕生成，非设计类）。
 
 ## 发现源（只作线索，不当来源）
 

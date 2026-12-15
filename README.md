@@ -4,7 +4,7 @@
 > 先聚焦 design，后续再扩到其他方向。
 > 仓库：https://github.com/jaxxchen003/awesome-codex-skills
 
-📊 **收录 skill：317** ｜ 🕐 **最后更新：2026-12-15** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
+📊 **收录 skill：336** ｜ 🕐 **最后更新：2026-12-16** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
 
 ---
 
@@ -79,13 +79,16 @@
 >
 >
 
+> 2026-12-16：本轮新增 19 条（#318 liquid-glass-ui-components、#319 skydive-ui、#320 dramatic-dashboard-design、#321 paperlight、#322 html-presentation、#323 3D-Library，均为网页设计；#324 poster、#326 vibepaper-skill，生图；#327 motion-forge、#328 ae-motion-design、#329 cinematic-video-skill、#330 short-explainer、#331 fitness-form-video、#332 blender-cinema、#333 vibe-knowledge-3d、#334 astra-animation、#335 kaka-storyboard，生视频；以上 17 条为 2026-12-15 新建。另补录 2 条：#325 PaperCard 生图、#336 UE-VFX-Skill 生视频，均为 2026-12-14 创建，由 hotskills.dev feed 线索追溯到原作者后入库）。GitHub Search 本轮 10 次查询共 52 个 2026-12-15 新建候选，核验后 17 条入库；其余 35 条因无参考图 / 视频、仅封面 / 横幅图、合集型、超范围或未提及 Codex 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 404×5，重试一次仍 404×5，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅已收 icon-design、unslop 报道与 logo-brand-designer、world-taste 等旧仓线索，无可追溯原作者的新条目）。skills.sh 首页已取到（200，约 910KB，JS 渲染、静态 HTML 未见新条目）；agentsuses /new 仍 404；open-design.ai 首页已取到（200，约 374KB，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-12-14，带出 PaperCard、UE-VFX-Skill 两条补录）。
+>
+
 ---
 
 ## 📑 目录
 
-- [🌐 网页设计](#-网页设计)（146）
-- [🖼️ 生图](#️-生图)（22）
-- [🎬 生视频](#-生视频)（149）
+- [🌐 网页设计](#-网页设计)（152）
+- [🖼️ 生图](#️-生图)（25）
+- [🎬 生视频](#-生视频)（159）
 - [🤝 参与方式](#-参与方式)
 - [⚠️ 免责声明](#️-免责声明)
 
@@ -1182,6 +1185,48 @@
 - **参考图**：StudentHub 画廊示例站 https://raw.githubusercontent.com/BlazeShaper/web-design-craft/main/docs/showcase.png
 - **类型**：设计规则（响应式网页设计指南）
 
+### 318. liquid-glass-ui-components — 液态玻璃 UI 组件：半透明表面与动态高光 🟡
+- **作者**：Siliyoung
+- **仓库**：https://github.com/Siliyoung/liquid-glass-ui-components（0★，MIT，2026-12-16 核验；创建 2026-12-15；`SKILL.md`）
+- **一句话**：Codex skill：给现有组件做 Liquid Glass 质感——半透明表面、局部高光与细腻纵深，附跨平台设计指南与在线演示。
+- **参考图**：液态玻璃组件对比图 https://raw.githubusercontent.com/Siliyoung/liquid-glass-ui-components/main/docs/images/comparison.png
+- **类型**：代码生成（CSS / 组件样式，不调图片模型）
+
+### 319. skydive-ui — 32 项 UI 检查：找出让人卡住的导航并复测 🟡
+- **作者**：Yonas143
+- **仓库**：https://github.com/Yonas143/skydive-ui（0★，许可证未声明，2026-12-16 核验；创建 2026-12-15；`skills/skydive/SKILL.md`）
+- **一句话**：面向 Codex、Claude Code、Cursor 的 UI/UX skill：用 32 项设计检查测网站与应用，定位导航阻碍、修代码后复测，并分享交互式记分牌。
+- **参考图**：UI 审计演示动图 https://raw.githubusercontent.com/Yonas143/skydive-ui/main/docs/media/audit.gif
+- **类型**：设计工具（UI/UX 检查与复测）
+
+### 320. dramatic-dashboard-design — 戏剧感仪表盘：一屏看完、每个数字可点 🟡
+- **作者**：rhandyval
+- **仓库**：https://github.com/rhandyval/dramatic-dashboard-design-skill（0★，MIT，2026-12-16 核验；创建 2026-12-15；`skills/dramatic-dashboard-design/SKILL.md`）
+- **一句话**：仪表盘设计 skill（支持 Codex CLI 等 agent）：板面有戏剧感但克制——一屏、冷静动效、无霓虹，每个数字可点开核对。
+- **参考图**：Store Pulse 仪表盘动图 https://raw.githubusercontent.com/rhandyval/dramatic-dashboard-design-skill/main/docs/images/store-pulse-hero.gif
+- **类型**：代码生成（仪表盘界面与动效）
+
+### 321. paperlight — 暖纸编辑风：手绘墨线给网页与 Remotion 🟡
+- **作者**：rumoii
+- **仓库**：https://github.com/rumoii/paperlight（0★，MIT，2026-12-16 核验；创建 2026-12-15；`skill/SKILL.md`）
+- **一句话**：安静的编辑风 agent skill：暖纸底、一个强调色、手绘墨线插画引擎，适用于网页与 Remotion 视频，支持 Claude Code 与 Codex。
+- **参考图**：Paperlight 展示页 https://raw.githubusercontent.com/rumoii/paperlight/main/docs/showcase/greeting-light.png
+- **类型**：设计系统（暖纸编辑风 + SVG 手绘墨线引擎）
+
+### 322. html-presentation — 单个离线 HTML 的动画演示稿 🟡
+- **作者**：letya999
+- **仓库**：https://github.com/letya999/html-presentation（0★，MIT，2026-12-16 核验；创建 2026-12-15；`skills/html-presentation/SKILL.md`）
+- **一句话**：agent skill：做能在浏览器打开的动画演示稿，单个离线 HTML 文件，附插图式讲解、交互图与浏览器布局检查，20 个场景示例。
+- **参考图**：动画演示稿预览动图 https://raw.githubusercontent.com/letya999/html-presentation/main/docs/preview/print-run.gif
+- **类型**：代码生成（离线 HTML 动画演示）
+
+### 323. 3D-Library — 一个 Codex skill 装 66 份 3D 实用指南 🟡
+- **作者**：burconsult
+- **仓库**：https://github.com/burconsult/3D-Library（0★，许可证未声明，2026-12-16 核验；创建 2026-12-15；`skills/3d-library/SKILL.md`）
+- **一句话**：一个 Codex skill 内含 66 份实用指南：建模、布光、让场景在目标设备上跑起来，从镜头、模型或渲染故障出发选指南并验收结果。
+- **参考图**：黄铜叶片画廊 Three.js 渲染 https://raw.githubusercontent.com/burconsult/3D-Library/main/docs/tide.png
+- **类型**：代码生成（Three.js / Blender 程序化 3D）
+
 ---
 
 ## 🖼️ 生图
@@ -1352,6 +1397,27 @@
 - **一句话**：社媒轮播图 skill：先文案后版式再检查，用一个 HTML 文件渲染全部 1080x1350 页面、真实浏览器校验，批准后导出 PNG；不用设计软件、不调图片 API，支持 Codex。
 - **参考图**：六页轮播示例第一页 https://raw.githubusercontent.com/iang0h/carousel-skill/main/examples/dinner-plan-six-slides/png/01-the-group-chat.png
 - **类型**：代码生成（HTML 渲染轮播图 PNG，不调图片模型）
+
+### 324. poster — 海报与演示单页：瑞士风与彩色报告风 🟡
+- **作者**：fanximing994-afk
+- **仓库**：https://github.com/fanximing994-afk/poster（1★，MIT，2026-12-16 核验；创建 2026-12-15；`SKILL.md`）
+- **一句话**：为 Codex 设计的开源海报与演示单页技能：黑白瑞士风、彩色报告风、多语排版、PNG 渲染与多智能体审稿，从一句主题或一张照片开始。
+- **参考图**：海报示例图 https://raw.githubusercontent.com/fanximing994-afk/poster/main/examples/echo.png
+- **类型**：代码生成（SVG 排版 + PNG 渲染）
+
+### 325. PaperCard — 论文变 3:4 滑动卡片组：小红书与公众号 🟡
+- **作者**：JunyaoHu
+- **仓库**：https://github.com/JunyaoHu/PaperCard（3★，MIT，2026-12-16 核验；创建 2026-12-14；`SKILL.md`）
+- **一句话**：Agent Skill：把 AI 论文、研究博客与 GitHub 项目变成移动优先的 3:4 可滑动卡片组（1080×1440 PNG），适配小红书、公众号图片消息、X 与 LinkedIn。
+- **参考图**：论文卡片组首卡 https://raw.githubusercontent.com/JunyaoHu/PaperCard/main/posts/2026-12-14-can-llms-replace-video-diffusion/output/card_01.png
+- **类型**：代码生成（卡片排版渲染 PNG）
+
+### 326. vibepaper-skill — 72 个创意 skill：分镜、角色与产品大片 🟡
+- **作者**：starrank-soft
+- **仓库**：https://github.com/starrank-soft/vibepaper-skill（3★，MIT，2026-12-16 核验；创建 2026-12-15；`skills/`（72 个））
+- **一句话**：72 个 MIT 创意 agent skill：从编剧到视觉设计，含分镜、图片、视频、角色设计、摄影指导与产品 campaign，可装进 Codex 或 Claude Code。
+- **参考图**：角色一致性 showcase 封面 https://raw.githubusercontent.com/starrank-soft/vibepaper-skill/main/showcase/character-consistency/cover.webp
+- **类型**：模型生成（面向图片 / 视频模型的分镜与角色工作流）
 
 ---
 
@@ -2475,6 +2541,76 @@
 - **参考图**：信使山径行走转身动图 https://raw.githubusercontent.com/walm00/turntable-25d/main/docs/ridge.gif
 - **类型**：代码 + 模型混合（模型概念图 + 代码烘焙精灵）
 
+### 327. motion-forge — 一句话出动效设计视频：6 种命名风格 🟡
+- **作者**：Mugetsu-c
+- **仓库**：https://github.com/Mugetsu-c/motion-forge（0★，MIT，2026-12-16 核验；创建 2026-12-15；`SKILL.md`）
+- **一句话**：Agent Skill：一句话生成 motion-design 视频，6 种命名风格自动选风、免费配音，Chromium + Three.js 逐帧渲染，支持 Codex 等多家 agent。
+- **参考图**：product-breakdown 风格预览 https://raw.githubusercontent.com/Mugetsu-c/motion-forge/main/styles/product-breakdown/preview.jpg
+- **类型**：代码生成（Three.js 逐帧渲染 + FFmpeg）
+
+### 328. ae-motion-design — AE 动效：旁白拆动作节拍 + 可编辑表达式 🟡
+- **作者**：uncleda6
+- **仓库**：https://github.com/uncleda6/ae-motion-design（0★，MIT，2026-12-16 核验；创建 2026-12-15；`SKILL.md`）
+- **一句话**：After Effects 动效设计 skill：把一句旁白拆成可执行的动作节拍，在 AE 里用可编辑 JSX 表达式实现，再用渲染画面逐帧检查节奏。
+- **参考视频**：6 秒动感对比样片 https://raw.githubusercontent.com/uncleda6/ae-motion-design/main/references/feel-study.mp4
+- **类型**：代码生成（AE 表达式 + 渲染审片）
+
+### 329. cinematic-video-skill — AI 视频制作工具箱：分镜、运镜与逐帧检查 🟡
+- **作者**：AIvd-Lab
+- **仓库**：https://github.com/AIvd-Lab/cinematic-video-skill（0★，许可证未声明，2026-12-16 核验；创建 2026-12-15；`Video-Skills.zip` 内 `.agents`）
+- **一句话**：两套 Codex Skill 的短片工作流：分镜、运镜设计、转场预演、逐帧检查与中文上手指南，先做可对比的短镜头再决定哪一版继续。
+- **参考图**：运镜预演对比动图 https://raw.githubusercontent.com/AIvd-Lab/cinematic-video-skill/main/reveal.gif
+- **类型**：设计工具（分镜与运镜预演工作流）
+
+### 330. short-explainer — 带旁白的动画讲解短片：从选题到成片 🟡
+- **作者**：gyoridavid
+- **仓库**：https://github.com/gyoridavid/short-explainer-skills（0★，许可证未声明，2026-12-16 核验；创建 2026-12-15；`skills/short-explainer/SKILL.md`）
+- **一句话**：agent skill：从零做带旁白的动画讲解短片——选风格与画幅、调研写稿、定方向与分镜、录旁白、HyperFrames 渲染并校验成片 MP4。
+- **参考图**：讲解短片风格帧 https://raw.githubusercontent.com/gyoridavid/short-explainer-skills/main/skills/short-explainer/assets/style-frame.png
+- **类型**：代码生成（HyperFrames HTML 渲染 + TTS 旁白）
+
+### 331. fitness-form-video — 健身视频变教练片：轨迹、关节角与姿势矫正 🟡
+- **作者**：Brenden112
+- **仓库**：https://github.com/Brenden112/fitness-form-video（1★，MIT，2026-12-16 核验；创建 2026-12-15；`SKILL.md`）
+- **一句话**：Codex Skill：把训练片段做成 1080p 教练视频，反馈直接画在画面上——手部轨迹、起止对比、关节角度、次数统计与肌群图解。
+- **参考图**：划船动作分析演示动图 https://raw.githubusercontent.com/Brenden112/fitness-form-video/main/examples/demo.gif
+- **类型**：代码生成（动作追踪叠加渲染）
+
+### 332. blender-cinema — Codex + Blender 电影 CG 与音乐 MV 🟡
+- **作者**：cxbrucewayen
+- **仓库**：https://github.com/cxbrucewayen/blender-cinema（0★，MIT，2026-12-16 核验；创建 2026-12-15；`skills/blender-cinema/SKILL.md`）
+- **一句话**：用 Codex 和 Blender 制作可编辑的电影 CG 与音乐 MV：从参考图或一首歌出发设计镜头、布光运镜，用代表帧与带声试片检查结果。
+- **参考图**：《潮汐信号》对比帧 https://raw.githubusercontent.com/cxbrucewayen/blender-cinema/main/examples/compare.jpg
+- **类型**：代码生成（Blender 三维渲染）
+
+### 333. vibe-knowledge-3d — 一个问题到一部竖屏 3D 科普短片 🟡
+- **作者**：xiaoheikejiliu
+- **仓库**：https://github.com/xiaoheikejiliu/vibe-knowledge-3d（0★，MIT，2026-12-16 核验；创建 2026-12-15；`SKILL.md`）
+- **一句话**：适用于 Codex、Claude Code、Gemini CLI：查证原理、写分镜、建模并逐格检查，Three.js 实时预览，成片可用 WebGL 或 Blender Cycles 逐帧渲染。
+- **参考图**：扎带工作室科普片预览动图 https://raw.githubusercontent.com/xiaoheikejiliu/vibe-knowledge-3d/main/assets/zip-tie-studio/preview.gif
+- **类型**：代码生成（Three.js / Blender Cycles 渲染）
+
+### 334. astra-animation — 电影感 3D 产品片：一条相机旅程讲完 🟡
+- **作者**：systoai-design
+- **仓库**：https://github.com/systoai-design/astra-animation（3★，MIT，2026-12-16 核验；创建 2026-12-15；`SKILL.md`）
+- **一句话**：免费 agent skill：教 coding agent 像动效工作室一样导演产品发布片——一条连续相机旅程、角色贯穿每次切镜、动效锁音乐、逐帧检查渲染。
+- **参考图**：产品片飞行镜头 https://raw.githubusercontent.com/systoai-design/astra-animation/main/docs/media/share-flight.webp
+- **类型**：代码生成（three.js / Blender 渲染）
+
+### 335. kaka-storyboard — 漫剧分镜导演：剧本到首帧与视频提示词 🟡
+- **作者**：kakabian
+- **仓库**：https://github.com/kakabian/kaka-storyboard（0★，许可证未声明，2026-12-16 核验；创建 2026-12-15；`SKILL.md`）
+- **一句话**：面向中文漫剧、动态漫与动画短剧的通用 Agent Skill：把剧本编排成可执行的镜头时间线，逐段交付首帧与视频提示词，支持对白校验与跨镜接戏。
+- **参考图**：HappyWan 生成片段动图 https://raw.githubusercontent.com/kakabian/kaka-storyboard/main/docs/happywan.webp
+- **类型**：模型生成（分镜提示词交付外部视频模型）
+
+### 336. UE-VFX-Skill — UE5 Niagara 特效：参考视频拆解到工程复查 🟡
+- **作者**：DaxingVFX
+- **仓库**：https://github.com/DaxingVFX/UE-VFX-Skill（21★，MIT，2026-12-16 核验；创建 2026-12-14；`Unreal-VFX-skill/skills/unreal-vfx/SKILL.md` 等 3 个）
+- **一句话**：面向 Unreal Engine Niagara 的 AI 辅助特效制作：从参考视频拆解节奏与运动，或从设计稿规划形态、材质、出场与消散，再回工程制作与复查。
+- **参考图**：炽轮三连特效展示 https://github.com/user-attachments/assets/f3546f2b-5e5b-4b48-a271-83d88e4e2284
+- **类型**：代码生成（UE5 Niagara 特效工程）
+
 ---
 
 ## 暂不收录（已查到，缺源头或未核验）
@@ -2722,6 +2858,11 @@
 - **2026-12-14 新建候选、来源关系未核清暂缓**：xpfasd2/ai-animation-studio（60 风格动画画廊，内含名为 pixel-explainer 的 Codex skill，与已收 #162 pixel-explainer 同名、作者不同，两者来源关系未核清，暂不入库）。
 - **2026-12-14 新建候选、未提及 Codex 暂缓**：TufaniKunn/Animate（104 个微交互 Claude skill，README 0 处提及 Codex、无媒体）、andreistroescu/deck-film-factory（Claude Code 演示 / 动效片双 skill，有示例图，但 README 0 处提及 Codex）、lugasrmdhn/design（品牌 / logo 设计 skill，README 0 处提及 Codex、无媒体）。
 - **2026-12-14 新建候选、合集型 / 超范围暂缓**：shlyne/hardware-design（硬件 / PCB 设计，超范围）、yanrui66666/soil-dom-metal-mechanism（土壤化学机制判读，超范围）、jiugui1/academic-suite（科研写作，超范围）、AntreasKouloumis/LudoGrade（Unity 游戏 skill 包，超范围）、dantejoe2026/download-clean-video-collection（短视频收集清理，超范围）、jedliuai/Jed-video-publisher-skill（多平台视频发布准备，超范围）、Asterracy/web-video-watch（浏览器视频检视工具，超范围）、ZeyuYan66/eng-media-skillkit（81 技能合集）、rhinorescuejason-cpu/astra-video-guard（视频 token 守卫工具，超范围）、BrandonDucar/dreamnet-hermes-skills（通用 skill 合集）、Fable-Forge/show2build（录屏转需求与代码，非设计生成）、azc5188-hub/azc5188（短视频工作流工具包，无媒体）、craft-agent/media-tools（媒体测量 / 编辑工具，超范围）、ialimustufa/dashcam-toolkit（行车记录仪工具包，超范围）。
+
+- **2026-12-15 新建候选、无参考图 / 视频暂缓**：robinsonprojects/codex-skills（50 skill 合集，无媒体）、abstractkevin92-dotcom/u01-design-skills（日文资料 skill 集，无媒体）、hddung89/enterprise-ui-ux-design-guidelines（企业 UI 规范，无媒体）、3209290369/frontend-studio（前端设计 skill，无媒体）、aixiaxue2003/prism-studio（UI 设计 skill，无媒体）、xezom-labs/xezom-web-accessibility（无障碍 skill，无媒体）、67lisalinale-netizen/Video-Skills（视频 skill 集，无媒体）、p0page/video-editor-skill（ChatCut 剪辑 skill，无媒体）、luqmannulhakimm/ai-video-skills（仅到分镜审批、无媒体）、yueyueduan-0418/comsol-video（COMSOL 科普视频，无媒体）、Firzadf/skill-animasi（印尼语动画 skill 包，无媒体）、protoface-ai/agent-skills（API 插件包，无媒体）、montorox/montschema-free（讲解视频，无媒体）、iyou00/video-director（视频导演 skill，无媒体）、vincenzolandino/reel-workbench（短视频剪辑，无媒体）、antonyoandrei/unsloppy（界面精修 skill，无媒体）、hiratahokuto/blender-3d-anime-skill（Blender 科学动画，无媒体）。
+- **2026-12-15 新建候选、仅封面 / 横幅图暂缓**：unicool22/design-reference-skill（28 个设计网站参考，仅 cover / study 插图）、actdive/actdive-skills（通用 skill 合集，仅 hero / 架构图）、Transcendo/vibe-motion（代码动画模板，仅 banner 图）。
+- **2026-12-15 新建候选、未提及 Codex / 合集型 / 超范围暂缓**：sairaj027/Tui-Design-Skill（终端 UI skill，README 无媒体且徽章指向 pageton 原仓库，来源待核）、wedxvgt2/roblox-economy-design 与 wedxvgt2/roblox-game-design（游戏经济 / 玩法设计，超范围）、WebStory-App/webstory-skills（README 0 处提及 Codex）、pky1572/proofsheet（Hallmark 衍生，0 处提及 Codex、无媒体）、kyrylomoiseiev/design-motion-skill（0 处提及 Codex、无媒体）、neelsatish/designmaster（0 处提及 Codex、无媒体）、luckboy0214-tech/personal-ip-gif-skill（0 处提及 Codex、无媒体）、gpraveen55/Praveen_3d_portfolio（个人作品集站，非 skill）、Matisses987/video-summary-skill（视频摘要，超范围）、3413222539-hub/douyin-video-skill（抖音视频分析，超范围）、aifiredotco/awesome-claude-video-editing（awesome 合集型）、almandsky/youtube-extractor（转录提取，超范围）、imtiazrayhan/framesfield-mcp（MCP 规格服务，超范围）、POuRIos/machdive（桌面视觉引擎，超范围）。
+- **hotskills.dev 2026-12-14 线索暂缓**：DrHazemAli/well-architected（138 skill 工程合集，超范围）、oil-oil/xhs-check（小红书过审检查，README 0 处提及 Codex、仅 hero / 流程图）。
 
 ## 发现源（只作线索，不当来源）
 

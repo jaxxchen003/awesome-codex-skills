@@ -4,7 +4,7 @@
 > 先聚焦 design，后续再扩到其他方向。
 > 仓库：https://github.com/jaxxchen003/awesome-codex-skills
 
-📊 **收录 skill：357** ｜ 🕐 **最后更新：2026-12-17** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
+📊 **收录 skill：379** ｜ 🕐 **最后更新：2026-12-18** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
 
 ---
 
@@ -83,15 +83,16 @@
 >
 
 > 2026-12-17：本轮新增 21 条（#337 web-design-skill、#338 design-qa-skill、#339 anti-ai-design、#340 dl-soft-ui、#341 codify、#342 aesthetic-frontend、#343 material-design-skill，均为网页设计；#344 architecture-diagram-skill、#345 marque、#346 zhazha-red-packet-cover、#347 codex-face-scan-harness、#349 room-from-video，生图；#350 social-video-concat、#351 arc-video-skill、#352 claude-codex-wrapped、#353 Video-Library、#354 chalk-irasutoya-handdraw、#355 film-anything、#356 3d-animation-director，生视频；以上 19 条为 2026-12-16 新建。另补录 2 条：#348 Anyone3D 生图（2026-12-15 创建，hotskills.dev feed 线索）、#357 explainer-video 生视频（2026-12-06 创建，web search 趋势线索），均追溯到原作者后入库）。GitHub Search 本轮 10 次查询共 56 个 2026-12-16 新建候选，核验后 19 条入库；其余 37 条因无参考图 / 视频、仅封面 / 流程图、合集型、超范围或未提及 Codex 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 404×5，重试一次 404×4 / 429×1，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅 explainer-video 趋势报道、awesome-tested-design-skills 合集与 skillry 聚合站，无可追溯原作者的新条目）。skills.sh 首页已取到（200，约 910KB，JS 渲染、静态 HTML 未见新条目）；agentsuses /new 仍 404；open-design.ai 首页已取到（200，约 350KB，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-12-15，带出 Anyone3D 一条补录）。
+> 2026-12-18：本轮新增 22 条（#358 kiln、#359 JokerPokerUI、#360 ui-design-partner、#361 apple-design-skill、#362 ui-motion-craft、#363 mobile-ui-design-studio、#364 HumanCraft、#365 liquid-glass-skills、#366 web-app-design、#367 aura-design-skill、#368 sauce、#369 ui-ux-master、#370 aesthetic-research-skill，网页设计；#371 behance-case-study、#372 ppt-skill、#373 logo-maker、#374 xiaochai-image-skill，生图；#375 estudio-criativo、#376 Motion-design-steroid、#377 Editing-steroid、#378 curoskill-video-skills、#379 Axeonetic-video-studio，生视频；均为 2026-12-16 至 12-17 新建）。GitHub Search 本轮 10 次查询成功（后 2 次查询因未认证 API 限流 403 未取到）共 60 个窗口内新建候选，核验后 22 条入库；其余因无真实参考图 / 视频、仅徽章图、合集型、超范围或未提及 Codex 暂缓。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 429×5，重试一次仍 429×5，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅聚合评测与 skillry 等聚合站，无可追溯原作者的新条目）。skills.sh 首页已取到（200，JS 渲染、静态 HTML 未见新条目）；agentsuses 首页已取到（200，未见新条目）；open-design.ai 首页已取到（200，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。
 >
 
 ---
 
 ## 📑 目录
 
-- [🌐 网页设计](#-网页设计)（159）
-- [🖼️ 生图](#️-生图)（31）
-- [🎬 生视频](#-生视频)（167）
+- [🌐 网页设计](#-网页设计)（172）
+- [🖼️ 生图](#️-生图)（35）
+- [🎬 生视频](#-生视频)（172）
 - [🤝 参与方式](#-参与方式)
 - [⚠️ 免责声明](#️-免责声明)
 
@@ -1279,6 +1280,97 @@
 - **参考图**：Material showcase 截图 https://raw.githubusercontent.com/neckmnull/material-design-skill/main/artwork/screenshots/showcase-hero.png
 - **类型**：设计系统（Material tokens 与动效规则）
 
+### 358. kiln — 给一张参考图，窑出带真实折射玻璃的成品 UI 🟡
+- **作者**：noclipepe
+- **仓库**：https://github.com/noclipepe/kiln（0★，MIT，2026-12-18 核验；创建 2026-12-17；根目录 SKILL.md）
+- **一句话**：给 agent 一张参考图，得到同风格的成品可用 UI：真实折射玻璃与动画背景，支持 Claude Code 与 Codex。
+- **参考图**：成品 UI 示例图 https://raw.githubusercontent.com/noclipepe/kiln/main/assets/hero.jpg
+- **类型**：代码生成（折射玻璃与动画背景）
+
+### 359. JokerPokerUI — 游戏优先的像素 UI：全高边栏 + HUD + 触感控件 🟡
+- **作者**：subsurfmod
+- **仓库**：https://github.com/subsurfmod/JokerPokerUI（0★，MIT，2026-12-18 核验；创建 2026-12-17；`skills/joker-poker-ui/SKILL.md`）
+- **一句话**：游戏优先的 agent skill：触感像素 UI、动效与定制 SVG 美术，适用于游戏、游戏工作室站与平面设计，附六个可运行示例。
+- **参考图**：像素 UI 预览图 https://raw.githubusercontent.com/subsurfmod/JokerPokerUI/main/docs/preview.png
+- **类型**：代码生成（像素 UI 与 SVG 美术）
+
+### 360. ui-design-partner — 说不出名字的网页效果：68 种交互模式对号入座 🟡
+- **作者**：a2284043424-spec
+- **仓库**：https://github.com/a2284043424-spec/ui-design-partner（0★，MIT，2026-12-18 核验；创建 2026-12-17；`skills/ui-design-partner/SKILL.md`）
+- **一句话**：把脑子里画面用大白话描述，匹配 68 种交互模式、对比在线示例，写代码前先确认行为，支持 Codex。
+- **参考图**：交互模式演示图 https://raw.githubusercontent.com/a2284043424-spec/ui-design-partner/main/docs/pointer-demo.png
+- **类型**：设计工具（交互模式命名与对比）
+
+### 361. apple-design-skill — Apple.com 式产品页：液态玻璃 + 交互画廊 🟡
+- **作者**：iambatuw
+- **仓库**：https://github.com/iambatuw/apple-design-skill（0★，许可证未声明，2026-12-18 核验；创建 2026-12-17；`skills/apple-web-design/SKILL.md`）
+- **一句话**：受 Apple.com 与 AirPods 5 页面启发：响应式商店页、Liquid Glass CSS、交互画廊与动效，支持 Codex 与 Claude Code。
+- **参考图**：Overtone 示例页截图 https://raw.githubusercontent.com/iambatuw/apple-design-skill/main/examples/overtone/overview.jpg
+- **类型**：代码生成（Apple 风产品页与液态玻璃）
+
+### 362. ui-motion-craft — 看起来是设计过、不是默认的 Web UI + 有理由的动效 🟡
+- **作者**：AhmedAnbar
+- **仓库**：https://github.com/AhmedAnbar/ui-motion-craft（0★，MIT，2026-12-18 核验；创建 2026-12-17；根目录 SKILL.md）
+- **一句话**：为 Web UI 做视觉方向、版式、OKLCH 配色与解释型动效：CSS/JS 动画、滚动效果、View Transitions、GSAP 与 three.js，兼顾无障碍与 RTL。
+- **参考图**：示例站截图 https://raw.githubusercontent.com/AhmedAnbar/ui-motion-craft/main/docs/images/hot-sauce.jpg
+- **类型**：代码生成（Web UI 与解释型动效）
+
+### 363. mobile-ui-design-studio — 移动端三套方向先比再建：UIKit / SwiftUI / Flutter 🟡
+- **作者**：lmmzzh
+- **仓库**：https://github.com/lmmzzh/mobile-ui-design-studio（0★，MIT，2026-12-18 核验；创建 2026-12-17；`skills/mobile-ui-design-studio/SKILL.md`）
+- **一句话**：给 Codex 的 iOS 与 Flutter UI 设计 skill：先探索三套方向，再用 UIKit、SwiftUI 或 Flutter 构建，离线对比截图，中英双语。
+- **参考图**：仓库预览图 https://opengraph.githubassets.com/1/lmmzzh/mobile-ui-design-studio
+- **类型**：代码生成（移动端 UI 三方向对比）
+
+### 364. HumanCraft — 落地页 + UI/UX 审计：可验证的前端改动 🟡
+- **作者**：NyxSenpai404
+- **仓库**：https://github.com/NyxSenpai404/HumanCraft（1★，许可证未声明，2026-12-18 核验；创建 2026-12-17；`skills/humancraft/SKILL.md`）
+- **一句话**：落地页、UI/UX 审计、响应式网页设计与无障碍检查的 agent skill，为 Codex 与 Antigravity 而建，附可选离线 Node.js CLI。
+- **参考图**：落地页改后示例 https://raw.githubusercontent.com/NyxSenpai404/HumanCraft/main/examples/gallery/improve/after-1024.png
+- **类型**：代码生成（落地页与 UI 审计）
+
+### 365. liquid-glass-skills — 液态玻璃用在真正要操作的地方：移动端导航与面板 🟡
+- **作者**：art-si
+- **仓库**：https://github.com/art-si/liquid-glass-skills（0★，许可证未声明，2026-12-18 核验；创建 2026-12-17；`skills/mobile-liquid-glass/SKILL.md`）
+- **一句话**：面向 Codex 与 Claude Code 的液态玻璃设计技能：移动端悬浮导航、分段选择、搜索框与底部面板，含交互动效、无障碍检查与离线演示。
+- **参考图**：交互动效演示 https://raw.githubusercontent.com/art-si/liquid-glass-skills/master/docs/images/interaction.gif
+- **类型**：代码生成（液态玻璃移动 UI）
+
+### 366. web-app-design — 现成 Web App 设计系统：tokens、组件、动效与审计 🟡
+- **作者**：James-push
+- **仓库**：https://github.com/James-push/web-app-design（1★，MIT，2026-12-18 核验；创建 2026-12-17；`skills/web-app-design/SKILL.md`）
+- **一句话**：开箱即用的 Web App 设计系统 skill：tokens、组件、动效、在线画廊，以及 audit / suggest / fix 三种模式，面向 coding agent。
+- **参考图**：设计系统外壳截图 https://raw.githubusercontent.com/James-push/web-app-design/main/docs/shell-light.png
+- **类型**：设计系统（tokens 与组件）
+
+### 367. aura-design-skill — 给 App 一层活的抖动 3D 质感：shader 背景 + 磨砂卡片 🟡
+- **作者**：Nexuss05
+- **仓库**：https://github.com/Nexuss05/aura-design-skill（0★，MIT，2026-12-18 核验；创建 2026-12-16；根目录 SKILL.md）
+- **一句话**：让任意 App 带上活的抖动 3D 观感：shader 背景、光线步进 3D 物体、磨砂卡片与 UI 音效，覆盖 SwiftUI、Web、Flutter 等，支持 Codex。
+- **参考图**：Aura 演示动图 https://raw.githubusercontent.com/Nexuss05/aura-design-skill/main/assets/aura-demo.gif
+- **类型**：代码生成（shader 与 3D 质感）
+
+### 368. sauce — 像设计工作室一样建站：17 个 skill + 15 种风格 🟡
+- **作者**：abundantbeing
+- **仓库**：https://github.com/abundantbeing/sauce（2★，MIT，2026-12-18 核验；创建 2026-12-16；`skills/` 下多个 SKILL.md）
+- **一句话**：让 coding agent 像设计工作室一样建网站与 App：17 个 skill、15 种风格，支持 Claude Code、Codex 与 Hermes。
+- **参考图**：演示合集图 https://raw.githubusercontent.com/abundantbeing/sauce/main/docs/readme/demos.webp
+- **类型**：代码生成（设计工作室式建站合集）
+
+### 369. ui-ux-master — 一个 skill 走完十套在线研究：选方向、建交互、查渲染 🟡
+- **作者**：vibecodooor
+- **仓库**：https://github.com/vibecodooor/ui-ux-master（0★，MIT，2026-12-18 核验；创建 2026-12-16；`ui-ux-master/SKILL.md`）
+- **一句话**：给设计网站、App、折叠屏界面、海报与图形的 agent 一个 skill：十套在线研究、交互动效、CSS、折叠 UX 与像素审计。
+- **参考图**：十套研究示例图 https://raw.githubusercontent.com/vibecodooor/ui-ux-master/main/media/pocket-35.png
+- **类型**：代码生成（交互研究与像素审计）
+
+### 370. aesthetic-research-skill — 动手前先做审美调研：参考、色值、网格、验收 🟡
+- **作者**：sys007-07
+- **仓库**：https://github.com/sys007-07/aesthetic-research-skill（0★，MIT，2026-12-18 核验；创建 2026-12-17；根目录 SKILL.md）
+- **一句话**：网页、UI、海报、PPT 设计前的审美调研 skill：扫 GitHub 审美 skill、Awwwards/Dribbble/Behance 灵感、配色与网格笔记，附 QA 清单。
+- **参考图**：配色总览图 https://raw.githubusercontent.com/sys007-07/aesthetic-research-skill/main/skills/visual-taste-research/assets/palette-overview.png
+- **类型**：设计工具（审美调研流程）
+
 ---
 
 ## 🖼️ 生图
@@ -1512,6 +1604,34 @@
 - **一句话**：用 Codex 把手机走拍视频与两处实测尺寸变成可编辑 Blender 场景（PyCOLMAP + 高斯泼溅），同一房间换墙色与地毯出渲染图。
 - **参考图**：室内场景渲染图 https://raw.githubusercontent.com/macunaimaa/room-from-video/main/docs/03-Ink.jpg
 - **类型**：代码生成（摄影测量 + Blender 渲染）
+
+### 371. behance-case-study — 设计项目变 Behance 案例：故事、4:3 画面与 GIF 🟡
+- **作者**：TuneyLunes
+- **仓库**：https://github.com/TuneyLunes/behance-case-study（4★，MIT，2026-12-18 核验；创建 2026-12-17；根目录 SKILL.md）
+- **一句话**：把设计项目做成 Behance 案例：写故事、用代码排 4:3 画面、渲染 GIF、做照片封面与字段文案，支持 Claude Code 与 Codex。
+- **参考图**：案例演示动图 https://raw.githubusercontent.com/TuneyLunes/behance-case-study/main/docs/demo.gif
+- **类型**：代码生成（4:3 画面排版与 GIF）
+
+### 372. ppt-skill — AI 简报也要有审美：配色、字体与编辑式版式 🟡
+- **作者**：jeffchen792
+- **仓库**：https://github.com/jeffchen792/ppt-skill（0★，MIT，2026-12-18 核验；创建 2026-12-17；`.agents/skills/ppt-design/SKILL.md` 等）
+- **一句话**：给 Codex 的演示与海报设计 skill：智能配色、字体排印、编辑式版式与科研可视化，产出原生可编辑 PowerPoint。
+- **参考图**：编辑式版式示例 https://raw.githubusercontent.com/jeffchen792/ppt-skill/main/docs/showcase/editorial.png
+- **类型**：代码生成（简报与海报版式）
+
+### 373. logo-maker — 在名字里找图形：字标探索 + 小尺寸测试 + SVG 导出 🟡
+- **作者**：ShivaRajBadu
+- **仓库**：https://github.com/ShivaRajBadu/logo-maker（1★，许可证未声明，2026-12-18 核验；创建 2026-12-17；根目录 SKILL.md）
+- **一句话**：Claude Code 与 Codex 的 logo 设计 skill：探索定制字标与符号、在小尺寸下测试，导出 SVG 与 PNG 成品。
+- **参考图**：logo 画廊图 https://raw.githubusercontent.com/ShivaRajBadu/logo-maker/main/examples/gallery.png
+- **类型**：代码生成（SVG logo 与字标）
+
+### 374. xiaochai-image-skill — 小柴生图：GPT Image / Nano Banana / Seedream 一站调用 🟡
+- **作者**：zsl201314
+- **仓库**：https://github.com/zsl201314/xiaochai-image-skill（0★，MIT，2026-12-18 核验；创建 2026-12-16；根目录 SKILL.md）
+- **一句话**：给 Claude Code / Codex / OpenClaw 的生图 skill：经小柴 Image API 生成与编辑图片（GPT Image、Nano Banana 3 8K、Seedream、Midjourney），也可做视频与语音。
+- **参考图**：文生图示例 https://raw.githubusercontent.com/zsl201314/xiaochai-image-skill/main/examples/text-to-image.png
+- **类型**：模型生成（多模型生图 API）
 
 ---
 
@@ -2760,6 +2880,41 @@
 - **一句话**：agent skill：coding agent 写 Three.js / WebGL / Canvas 场景，从 132 个模板渲染 1080p 讲解 MP4，带配音字幕，不调视频模型，支持 Codex。
 - **参考图**：讲解片模板预告图 https://doorlessai.github.io/explainer-video/readme/trailer-hero.webp
 - **类型**：代码生成（Three.js / Canvas 本地渲染）
+
+### 375. estudio-criativo — UGC 与销售视频工作室：15 种剪辑风格 + 字幕工具 🟡
+- **作者**：raynanfelix
+- **仓库**：https://github.com/raynanfelix/estudio-criativo（0★，许可证未声明，2026-12-18 核验；创建 2026-12-16；`estudio-criativo/SKILL.md`）
+- **一句话**：UGC、动效设计、Reels 与视频销售信的 agent skill：15 种剪辑风格、字幕工具与 10 种音效，支持 Codex。
+- **参考图**：五种模式演示动图 https://raw.githubusercontent.com/raynanfelix/estudio-criativo/main/docs/demos/modes.gif
+- **类型**：代码生成（剪辑风格与字幕工具链）
+
+### 376. Motion-design-steroid — 一句话简报出动效：分镜验证 + 逐帧质检 🟡
+- **作者**：M1000coder
+- **仓库**：https://github.com/M1000coder/Motion-design-steroid（1★，MIT，2026-12-18 核验；创建 2026-12-17；`skill/SKILL.md`）
+- **一句话**：免费优先的可安装动效 skill：验证过的分镜、动态字体、实测缓动、安全区、本地渲染与逐帧 QC。
+- **参考图**：仓库预览图 https://opengraph.githubassets.com/1/M1000coder/Motion-design-steroid
+- **类型**：代码生成（动效分镜与本地渲染）
+
+### 377. Editing-steroid — 一文件搞定短视频剪辑：钩子、逐词字幕与 QC 门 🟡
+- **作者**：M1000coder
+- **仓库**：https://github.com/M1000coder/Editing-steroid（1★，MIT，2026-12-18 核验；创建 2026-12-16；`skill/SKILL.md`）
+- **一句话**：免费的视频剪辑 skill 包 + 本地 FFmpeg 工具：首帧钩子、逐词字幕、配音、音效、动效设计与交付前 QC 门。
+- **参考图**：仓库预览图 https://opengraph.githubassets.com/1/M1000coder/Editing-steroid
+- **类型**：代码生成（FFmpeg 剪辑工具链）
+
+### 378. curoskill-video-skills — 无脸 Reel / Shorts + 纪录片：三语配音到成片导出 🟡
+- **作者**：curioshot
+- **仓库**：https://github.com/curioshot/curoskill-video-skills（0★，许可证未声明，2026-12-18 核验；创建 2026-12-17；根目录 SKILL.md）
+- **一句话**：两个可移植 agent skill 把选题或链接做成成片：英/印地/孟加拉三语脚本与配音、Three.js/Blender 视觉、FFmpeg 渲染与 QA，支持 Codex。
+- **参考图**：仓库预览图 https://opengraph.githubassets.com/1/curioshot/curoskill-video-skills
+- **类型**：代码生成（Three.js / Blender / FFmpeg 渲染）
+
+### 379. Axeonetic-video-studio — 一个 skill 统管剪辑、动态图形、3D 与 VFX 🟡
+- **作者**：shaheer9023
+- **仓库**：https://github.com/shaheer9023/Axeonetic-video-studio（1★，MIT，2026-12-18 核验；创建 2026-12-17；根目录 SKILL.md）
+- **一句话**：统一的 AI 视频剪辑、动态图形、3D 与 VFX skill：Remotion 无黑缝转场、Blender 3D 产品镜头、FFmpeg 变速与响度母带，支持 Codex。
+- **参考图**：仓库预览图 https://opengraph.githubassets.com/1/shaheer9023/Axeonetic-video-studio
+- **类型**：代码生成（Remotion / Blender / FFmpeg）
 
 ---
 

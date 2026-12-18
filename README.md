@@ -4,7 +4,7 @@
 > 先聚焦 design，后续再扩到其他方向。
 > 仓库：https://github.com/jaxxchen003/awesome-codex-skills
 
-📊 **收录 skill：379** ｜ 🕐 **最后更新：2026-12-18** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
+📊 **收录 skill：393** ｜ 🕐 **最后更新：2026-12-19** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
 
 ---
 
@@ -84,15 +84,16 @@
 
 > 2026-12-17：本轮新增 21 条（#337 web-design-skill、#338 design-qa-skill、#339 anti-ai-design、#340 dl-soft-ui、#341 codify、#342 aesthetic-frontend、#343 material-design-skill，均为网页设计；#344 architecture-diagram-skill、#345 marque、#346 zhazha-red-packet-cover、#347 codex-face-scan-harness、#349 room-from-video，生图；#350 social-video-concat、#351 arc-video-skill、#352 claude-codex-wrapped、#353 Video-Library、#354 chalk-irasutoya-handdraw、#355 film-anything、#356 3d-animation-director，生视频；以上 19 条为 2026-12-16 新建。另补录 2 条：#348 Anyone3D 生图（2026-12-15 创建，hotskills.dev feed 线索）、#357 explainer-video 生视频（2026-12-06 创建，web search 趋势线索），均追溯到原作者后入库）。GitHub Search 本轮 10 次查询共 56 个 2026-12-16 新建候选，核验后 19 条入库；其余 37 条因无参考图 / 视频、仅封面 / 流程图、合集型、超范围或未提及 Codex 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 404×5，重试一次 404×4 / 429×1，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅 explainer-video 趋势报道、awesome-tested-design-skills 合集与 skillry 聚合站，无可追溯原作者的新条目）。skills.sh 首页已取到（200，约 910KB，JS 渲染、静态 HTML 未见新条目）；agentsuses /new 仍 404；open-design.ai 首页已取到（200，约 350KB，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-12-15，带出 Anyone3D 一条补录）。
 > 2026-12-18：本轮新增 22 条（#358 kiln、#359 JokerPokerUI、#360 ui-design-partner、#361 apple-design-skill、#362 ui-motion-craft、#363 mobile-ui-design-studio、#364 HumanCraft、#365 liquid-glass-skills、#366 web-app-design、#367 aura-design-skill、#368 sauce、#369 ui-ux-master、#370 aesthetic-research-skill，网页设计；#371 behance-case-study、#372 ppt-skill、#373 logo-maker、#374 xiaochai-image-skill，生图；#375 estudio-criativo、#376 Motion-design-steroid、#377 Editing-steroid、#378 curoskill-video-skills、#379 Axeonetic-video-studio，生视频；均为 2026-12-16 至 12-17 新建）。GitHub Search 本轮 10 次查询成功（后 2 次查询因未认证 API 限流 403 未取到）共 60 个窗口内新建候选，核验后 22 条入库；其余因无真实参考图 / 视频、仅徽章图、合集型、超范围或未提及 Codex 暂缓。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 429×5，重试一次仍 429×5，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未发现过去 24 小时内新发布的 design skill 原帖（仅聚合评测与 skillry 等聚合站，无可追溯原作者的新条目）。skills.sh 首页已取到（200，JS 渲染、静态 HTML 未见新条目）；agentsuses 首页已取到（200，未见新条目）；open-design.ai 首页已取到（200，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。
+> 2026-12-19：本轮新增 14 条（#380 design-engineering-skill、#381 craftui-skill、#382 fufu-atelier、#383 webtrace、#384 repo-speed-guide，网页设计；#387 hotkit skills、#388 vyncut、#389 lehari-creator、#390 muse-swap、#391 toto-demo-film，生视频；以上 10 条为 2026-12-17 至 12-18 新建。另补录 4 条：#385 carl-3d-ppt 网页设计（2026-12-10 创建）、#386 antialgorithm 生图（2026-11-14 创建）、#392 cinetic 生视频（v3，创建日期未核验）、#393 viral-shorts-kit 生视频（创建日期未核验），由 web search 与 hotskills.dev feed 线索追溯到原作者后入库）。GitHub Search 本轮 10 次查询成功（后 2 次查询因未认证 API 限流 403 未取到）共 105 个 2026-12-17 起新建候选，窗口内未收录 61 条核验后 10 条入库；其余因无真实参考图 / 视频、仅徽章 / 横幅 / 架构图、合集型、超范围、未提及 Codex 或 SKILL.md 路径未定位暂缓。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮 403×5，重试一次仍 403×5，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未定位到过去 24 小时内新发布的 design skill 原帖（带出 cinetic、antialgorithm、carl-3d-ppt 三条补录线索，无可核验 X 原帖，故本轮均为 🟡）。skills.sh 首页已取到（200，JS 渲染、静态 HTML 未见新条目）；agentsuses 首页已取到（200，未见新条目）；open-design.ai 首页已取到（200，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-12-17，带出 viral-shorts-kit 一条补录；app-design-md、blender-anything、Glyphmotion 因未提及 Codex 暂缓）。
 >
 
 ---
 
 ## 📑 目录
 
-- [🌐 网页设计](#-网页设计)（172）
-- [🖼️ 生图](#️-生图)（35）
-- [🎬 生视频](#-生视频)（172）
+- [🌐 网页设计](#-网页设计)（178）
+- [🖼️ 生图](#️-生图)（36）
+- [🎬 生视频](#-生视频)（179）
 - [🤝 参与方式](#-参与方式)
 - [⚠️ 免责声明](#️-免责声明)
 
@@ -1371,6 +1372,48 @@
 - **参考图**：配色总览图 https://raw.githubusercontent.com/sys007-07/aesthetic-research-skill/main/skills/visual-taste-research/assets/palette-overview.png
 - **类型**：设计工具（审美调研流程）
 
+### 380. design-engineering-skill — M3E + Apple HIG + 瑞士海报：设计工程硬数值规范 🟡
+- **作者**：mageperline
+- **仓库**：https://github.com/mageperline/design-engineering-skill（0★，MIT，2026-12-19 核验；创建 2026-12-18；`skills/design-engineering/SKILL.md`）
+- **一句话**：把 Google Material 3 Expressive、Apple HIG / Liquid Glass、Linear / Vercel / Stripe 与瑞士国际主义海报语言沉淀为可执行规范：对比度数学、弹簧动效、16:9 版式红线与交付自检，支持 Codex。
+- **参考图**：深色画廊视觉标杆图 https://raw.githubusercontent.com/mageperline/design-engineering-skill/main/assets/showcase-gallery-dark.jpg
+- **类型**：设计规则（跨 Agent 设计工程规范）
+
+### 381. craftui-skill — 不会漂移的设计系统：3 主题 + Shadcn kit + 装饰预设 🟡
+- **作者**：saaans
+- **仓库**：https://github.com/saaans/craftui-skill（0★，MIT，2026-12-19 核验；创建 2026-12-18；`skills/craftui/SKILL.md`）
+- **一句话**：craftui.design 免费 Starter 版：3 套主题与 AI 规则文件、Shadcn UI kit、带 hero 代码的 Decoration Kit 预设与 craftui check，支持 Claude Code、Codex 与 Cursor。
+- **参考图**：Gallery Wall 装饰预设图 https://raw.githubusercontent.com/saaans/craftui-skill/main/assets/presets/gallery-wall-studio.webp
+- **类型**：设计系统（主题 + 组件 kit + 预设）
+
+### 382. fufu-atelier — 选风格锁契约再双端验图：跨端前端设计工作流 🟡
+- **作者**：fufu223
+- **仓库**：https://github.com/fufu223/fufu-atelier（0★，MIT，2026-12-19 核验；创建 2026-12-18；`skills/fufu-atelier/SKILL.md`）
+- **一句话**：跨平台前端设计工作流：选定风格、锁定 DESIGN.md 契约、调用已核实开源资源，再用 1440px / 390px 双端真实渲染验收，支持 Codex、Antigravity 与 Claude Code。
+- **参考图**：管理后台桌面端示例图 https://raw.githubusercontent.com/fufu223/fufu-atelier/main/examples/showcase/admin-desktop.png
+- **类型**：代码生成（前端设计工作流 + 双端质检）
+
+### 383. webtrace — 把活网站逆向成 Next.js：设计 tokens + 像素对照 🟡
+- **作者**：sergeapollonov
+- **仓库**：https://github.com/sergeapollonov/webtrace（0★，MIT，2026-12-19 核验；创建 2026-12-18；`skills/reverse-engineer-website/SKILL.md` 等多个 SKILL.md）
+- **一句话**：本地优先的 agent skills 与 Playwright / CDP 工具包：把任意活网站逆向成干净的 Next.js / React 代码，带 W3C 设计 tokens、版块几何与像素差验证，支持 Codex。
+- **参考图**：原站与重建站对照图 https://raw.githubusercontent.com/sergeapollonov/webtrace/main/docs/showcase/comparison-hero.jpg
+- **类型**：代码生成（网站逆向 + 设计 tokens）
+
+### 384. repo-speed-guide — 陌生代码库变 3 分钟交互视觉指南：离线可跑 🟡
+- **作者**：kaiykk
+- **仓库**：https://github.com/kaiykk/repo-speed-guide（0★，MIT，2026-12-19 核验；创建 2026-12-18；根目录 SKILL.md）
+- **一句话**：agent skill 加确定性渲染器：把陌生大型代码库变成 100% 离线的 3 分钟交互视觉指南，带动画面板与路径核验，支持 Codex。
+- **参考图**：Hindsight 动画面板预览图 https://raw.githubusercontent.com/kaiykk/repo-speed-guide/main/docs/assets/hindsight-live.webp
+- **类型**：代码生成（交互视觉指南渲染）
+
+### 385. carl-3d-ppt — 演讲变离线单文件 3D 演示：Three.js + Blender 烘焙 🟡
+- **作者**：LearnPrompt
+- **仓库**：https://github.com/LearnPrompt/carl-3d-ppt（93★，MIT，2026-12-19 核验；创建 2026-12-10；根目录 SKILL.md）
+- **一句话**：把 PPT、演讲稿或历史科普做成 100% 离线单文件 3D HTML 交互演示：风格锁守排印、Blender 高模与 Cycles 烘焙、Three.js 实时互动，支持 Codex。
+- **参考图**：赵州桥主案例图 https://raw.githubusercontent.com/LearnPrompt/carl-3d-ppt/main/docs/images/v25/zhaozhou-hero-21x9.jpg
+- **类型**：代码生成（3D HTML 演示 + Blender 烘焙）
+
 ---
 
 ## 🖼️ 生图
@@ -1632,6 +1675,13 @@
 - **一句话**：给 Claude Code / Codex / OpenClaw 的生图 skill：经小柴 Image API 生成与编辑图片（GPT Image、Nano Banana 3 8K、Seedream、Midjourney），也可做视频与语音。
 - **参考图**：文生图示例 https://raw.githubusercontent.com/zsl201314/xiaochai-image-skill/main/examples/text-to-image.png
 - **类型**：模型生成（多模型生图 API）
+
+### 386. antialgorithm — 先说出最平庸的第一选择，再从项目里找理由偏离它 🟡
+- **作者**：mankidev
+- **仓库**：https://github.com/mankidev/antialgorithm（1,736★，MIT，2026-12-19 核验；创建 2026-11-14；根目录 SKILL.md）
+- **一句话**：面向海报、UI、logo 与创意工作的 agent skill：先点名模型最平均的第一选择，再用项目自身的理由偏离它；README 附同提示词有无 skill 的海报对照，支持 Codex。
+- **参考图**：海报有无 skill 对照图 https://raw.githubusercontent.com/mankidev/antialgorithm/main/images/showcase.png
+- **类型**：设计规则（反平均化创意方法）
 
 ---
 
@@ -2917,6 +2967,55 @@
 - **类型**：代码生成（Remotion / Blender / FFmpeg）
 
 ---
+
+### 387. hotkit skills — 一句话一种具体长相：5 个动效与落地页 skill 🟡
+- **作者**：hotkit-dev
+- **仓库**：https://github.com/hotkit-dev/skills（0★，Hotkit Skill License，2026-12-19 核验；创建 2026-12-17；`skills/shape-to-ui-states/SKILL.md` 等 5 个 SKILL.md）
+- **一句话**：Hotkit 免费 agent skills：每个只做一种具体长相，含 UI 状态变形、城市线条揭示、瑞士字体冲击等动效与落地页风格，本地渲染，支持 Codex。
+- **参考图**：Shape to UI States 演示动图 https://raw.githubusercontent.com/hotkit-dev/skills/main/assets/previews/shape-to-ui-states.gif
+- **类型**：代码生成（动效与落地页风格本地渲染）
+
+### 388. vyncut — 手机口播原片变竖屏成片：本地剪辑零 API key 🟡
+- **作者**：vynquantum
+- **仓库**：https://github.com/vynquantum/vyncut（0★，MIT，2026-12-19 核验；创建 2026-12-17；根目录 SKILL.md）
+- **一句话**：免费全本地 AI 口播视频剪辑 skill：丢进手机原片、用自然语言提要求，导出 1080×1920 竖屏 Reels / Shorts，零时间线、零付费 API key，支持 Codex。
+- **参考图**：VynCut 主视觉图 https://raw.githubusercontent.com/vynquantum/vyncut/main/assets/vyncut-hero.png
+- **类型**：代码生成（本地口播剪辑工具链）
+
+### 389. lehari-creator — 11 种创作者风格一键装：剪辑、动效与轮播图 🟡
+- **作者**：lehari1992
+- **仓库**：https://github.com/lehari1992/lehari-creator（0★，许可证未声明，2026-12-19 核验；创建 2026-12-18；ZIP 安装包内 skill，README 明示 Codex 安装方式）
+- **一句话**：11 个 AI 视频剪辑、动态图形与轮播图 skill 一次安装：从素材、语音笔记与想法到成片，每种风格带附件说明、剪辑规划与成片检查，支持 Codex。
+- **参考图**：LeHari Creator 示例封面图 https://raw.githubusercontent.com/lehari1992/lehari-creator/main/creator-cover.jpg
+- **类型**：代码生成（剪辑风格与动效工作流）
+
+### 390. muse-swap — 已有视频换角打包：选人定造型再交 Muse 生成 🟡
+- **作者**：suoha888
+- **仓库**：https://github.com/suoha888/muse-swap（0★，许可证未声明，2026-12-19 核验；创建 2026-12-18；根目录 SKILL.md）
+- **一句话**：把已有视频与人物参考图整理成 Muse 可执行的换角 ZIP：支持只换脸、只换妆或整体换角，先看试片再做全片，支持 Codex。
+- **参考图**：同屏换角对比动图 https://raw.githubusercontent.com/suoha888/muse-swap/main/demos/01-comparison.gif
+- **类型**：代码+模型混合（本地分析打包 + Muse 视频生成）
+
+### 391. toto-demo-film — 产品演示片导演笔记：真机画面 + 节拍卡点 🟡
+- **作者**：a215445-coder
+- **仓库**：https://github.com/a215445-coder/toto-demo-film（0★，许可证未声明，2026-12-19 核验；创建 2026-12-18；根目录 SKILL.md）
+- **一句话**：Codex 产品演示视频 skill：用真实 App 画面、节拍时机与可复用提示词做宣传片，附 SplitLah 100 秒演示与剪辑复盘。
+- **参考图**：SplitLah 演示视频封面图 https://i.ytimg.com/vi/DWK1DBR46yY/hqdefault.jpg
+- **类型**：代码生成（演示片分镜与剪辑复盘）
+
+### 392. cinetic — 一句话简报出发布片：脚本、动画、卡乐与质检 🟡
+- **作者**：Leonxlnx
+- **仓库**：https://github.com/Leonxlnx/cinetic（3,624★，MIT，2026-12-19 核验；创建日期未核验，v3 为本轮补录；`skills/cinetic-studio/SKILL.md`）
+- **一句话**：Cinetic v3 动效设计 skill：给 agent 一份发布、功能演示或讲解简报，它写脚本、做动画、按音乐剪辑并检查导出，成片与可改代码一起交付，支持 Codex。
+- **参考图**：Cinetic v3 发布演示动图 https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif
+- **类型**：代码生成（动效设计与发布片渲染）
+
+### 393. viral-shorts-kit — 五种无脸爆款格式开源复刻：技能、提示词与渲染代码 🟡
+- **作者**：flowith-ai
+- **仓库**：https://github.com/flowith-ai/viral-shorts-kit（11★，MIT，2026-12-19 核验；创建日期未核验，本轮补录；`skills/map-facts/SKILL.md` 等 5 个 SKILL.md）
+- **一句话**：五种无脸短视频格式的开源复刻：地图冷知识、3D 故事、历史故事、AI 水果剧与弹球逃逸，附 agent skill、提示词与渲染代码，支持 Codex。
+- **参考图**：Map facts 示例图 https://raw.githubusercontent.com/flowith-ai/viral-shorts-kit/main/docs/media/map-facts.jpg
+- **类型**：代码+模型混合（代码渲染 + AI 短剧生成）
 
 ## 暂不收录（已查到，缺源头或未核验）
 

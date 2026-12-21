@@ -4,7 +4,7 @@
 > 先聚焦 design，后续再扩到其他方向。
 > 仓库：https://github.com/jaxxchen003/awesome-codex-skills
 
-📊 **收录 skill：427** ｜ 🕐 **最后更新：2026-12-21** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
+📊 **收录 skill：443** ｜ 🕐 **最后更新：2026-12-22** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
 
 ---
 
@@ -89,13 +89,15 @@
 > 2026-12-21：本轮新增 23 条（#405 tiny-box、#406 kr-design-skills、#407 Aayamika、#408 web-triptych、#409 design-explorable-web、#410 app-ui-craft、#411 premium-design-skill、#412 deckcraft、#413 nativize、#414 jazz-ui-kit、#415 Website-Design-Intelligence、#416 creative-skills，网页设计；#417 competition-board、#418 design-hanzi、#419 graphic-design-to-psd、#420 3DWorldBuilding.skill，生图；#421 video-neovanguard、#422 ass-art-direction、#423 glint、#424 motion-alpha、#425 VideoStudio、#426 liquid-glass-lite、#427 ink-in-motion，生视频；其中 #420、#427 为 hotskills.dev feed 线索补录、创建日期未核验，其余为 2026-12-19 至 12-20 新建）。GitHub Search 本轮 10 次查询成功（后 2 次查询因未认证 API 限流 403 未取到）共 98 个 2026-12-19 起新建候选，窗口内未收录 65 条核验后 21 条入库；其余 44 条因无参考图 / 视频、仅 logo / 图标图、合集型、超范围或未提及 Codex 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区各尝试一次均 403，未取到帖子列表；Arctic Shift 补查最新帖只到 2026-12-17 18:08 UTC、索引滞后于本轮窗口，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未定位到过去 24 小时内新发布的 design skill 原帖（仅已收 cinetic / impeccable / icon-design 报道与 gabros20/design-skill、vdigitaldesign/design-agent-skills 两条线索，后两者因 README 无媒体或仅 hero SVG 暂缓，故本轮均为 🟡）。skills.sh 首页已取到（200，JS 渲染、静态 HTML 未见新条目）；agentsuses 首页已取到（200，未见新条目）；open-design.ai 首页已取到（200，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-12-18，带出 3DWorldBuilding.skill、ink-in-motion 两条补录；muse-hot-dance-director、inkloop 因 README 未提及 Codex 暂缓）。
 >
 
+> 2026-12-22：本轮新增 16 条（#428 design-skills、#429 intelligent-ui、#430 naver-style-design-skill、#431 design-journey、#432 d2c、#433 design、#434 inhouse、#435 web-craft，网页设计；#436 boxx-skills、#437 gpt-image-api-skill、#438 tressform，生图；#439 v2-architecture-video、#440 saas-motion-video-skill、#441 snapcut、#442 ai-skill-for-saas-motion-videos、#443 build-live2d，生视频；其中 #438、#443 为 hotskills.dev feed 线索补录、创建日期未核验，其余为 2026-12-20 至 12-21 新建）。GitHub Search 本轮 10 次查询成功（第 11 次因未认证 API 限流 403 未取到、第 12 次未跑）共 118 个去重候选，窗口内 93 条，其中 49 条为批量生成的“Production Agent Skills … Kit”合集型仓库（约 375★、模板化描述）直接排除；其余窗口内未收录 43 条核验后 14 条入库，另 29 条因无参考图 / 视频、合集型、超范围或未提及 Codex 暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区各尝试一次均 403，未取到帖子列表；Arctic Shift 补查最新帖只到 2026-12-17 18:08 UTC、索引滞后于本轮窗口，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未定位到过去 24 小时内新发布的 design skill 原帖（仅 LinklyAI/awesome-ai-design-skills 合集与已收条目报道，故本轮均为 🟡）。skills.sh 首页已取到（200，JS 渲染、静态 HTML 未见新条目）；agentsuses 首页已取到（200，未见新条目）；open-design.ai 首页已取到（200，未见新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-12-19，带出 tressform、build-live2d 两条补录；code-history-short 因 README 未提及 Codex、redhand 与 long-haul 因超范围暂缓）。
+>
 ---
 
 ## 📑 目录
 
-- [🌐 网页设计](#-网页设计)（192）
-- [🖼️ 生图](#️-生图)（40）
-- [🎬 生视频](#-生视频)（195）
+- [🌐 网页设计](#-网页设计)（200）
+- [🖼️ 生图](#️-生图)（43）
+- [🎬 生视频](#-生视频)（200）
 - [🤝 参与方式](#-参与方式)
 - [⚠️ 免责声明](#️-免责声明)
 
@@ -1514,6 +1516,62 @@
 - **参考图**：短视频动效预览图 https://raw.githubusercontent.com/skillandhq/creative-skills/main/previews/short-video-motion-full-page-screenshot-camera-tour.webp
 - **类型**：代码+模型混合（本地渲染脚本 + 商业图 skill 合集）
 
+### 428. design-skills — Material 3 一致性 + Figma grounding + UI review 三件套 🟡
+- **作者**：veresv
+- **仓库**：https://github.com/veresv/design-skills（0★，MIT，2026-12-22 核验；创建 2026-12-20；`consistency/SKILL.md` 等三个 SKILL.md）
+- **一句话**：三个同格式 skill 在 Claude Code 与 Codex 里跑：Material 3 + 8px 网格生成配色、经 Figma MCP 读精确字体与 token 做 grounding、只读 UI review 带 before/after 安全修复与撤销。
+- **参考图**：UI review 修复后示例图 https://raw.githubusercontent.com/veresv/design-skills/main/assets/after.png
+- **类型**：设计规则（Material 3 + Figma grounding + UI review）
+
+### 429. intelligent-ui — 一句话、表格还是控件：自适应 UI 决策 🟡
+- **作者**：utkubuilds
+- **仓库**：https://github.com/utkubuilds/intelligent-ui（1★，自定义许可（见仓库 LICENSE），2026-12-22 核验；创建 2026-12-20；`skills/intelligent-ui/SKILL.md`）
+- **一句话**：UI 设计 skill：帮 agent 判断什么时候一句话就够、什么时候要对比表格、什么时候该给用户控件，并规定数据变化时保留什么，支持 Codex。
+- **参考图**：intelligent-ui 概念图 https://raw.githubusercontent.com/utkubuilds/intelligent-ui/main/assets/intelligent-ui.png
+- **类型**：设计规则（自适应 / 生成式 UI 决策）
+
+### 430. naver-style-design-skill — NAVER 风格 UI：与真实画面 1:1 对照的设计系统 🟡
+- **作者**：pyojeonglim
+- **仓库**：https://github.com/pyojeonglim/naver-style-design-skill（0★，MIT，2026-12-22 核验；创建 2026-12-21；根目录 SKILL.md）
+- **一句话**：把 SmartStore、NAVER Pay 2025–26 真实画面 1:1 对照成设计系统：签名绿 #03A94D、12px 卡片、零依赖 Python linter 与 HTML demo，支持 Claude Code、Codex、Cursor。
+- **参考图**：NAVER 风格 UI 预览图 https://raw.githubusercontent.com/pyojeonglim/naver-style-design-skill/main/examples/naver-style-preview.png
+- **类型**：设计规则（NAVER 设计系统 + linter）
+
+### 431. design-journey — 先查清问题再改界面：产品设计诊断之旅 🟡
+- **作者**：razavioo
+- **仓库**：https://github.com/razavioo/design-journey（0★，许可证未声明，2026-12-22 核验；创建 2026-12-21；`skills/design-journey/SKILL.md`）
+- **一句话**：可移植的产品设计 skill：从“哪里不对劲”出发，先调查用户为什么找不到下一步，再设计、实现并测试界面，支持 Claude Code 与 Codex。
+- **参考图**：Design Journey 动图 https://raw.githubusercontent.com/razavioo/design-journey/main/docs/assets/journey.gif
+- **类型**：设计规则（诊断 → 设计 → 实现 → 验证）
+
+### 432. d2c — Figma 设计还原：浏览器截图逐项量化验收 🟡
+- **作者**：wizstar-ai
+- **仓库**：https://github.com/wizstar-ai/d2c（4★，MIT，2026-12-22 核验；创建 2026-12-21；根目录 SKILL.md）
+- **一句话**：给 Claude Code / Codex 的 Figma 设计还原 skill：在现有 React / Vue 3 项目里复用组件与 Token 落地可交互代码，再用真实浏览器截图逐项比对、脚本按阈值判定是否还原，AI 不能自己宣布完成。
+- **参考图**：Figma 还原前后对比图 https://raw.githubusercontent.com/wizstar-ai/d2c/main/docs/showcase/t4-interactive-hover-final-compare.png
+- **类型**：代码生成（Figma → React / Vue 代码 + 截图验收）
+
+### 433. design — 13 个当代艺术方向 + 39 张视觉样本图 🟡
+- **作者**：star-evan
+- **仓库**：https://github.com/star-evan/design（0★，MIT，2026-12-22 核验；创建 2026-12-21；`skills/design/SKILL.md`）
+- **一句话**：当代艺术指导 skill：内置 13 个差异鲜明的视觉方向与 39 张原创样本图，先让 agent 看图定色值、材质、字重与构图，再转成界面代码、品牌系统或书籍插画，支持 Claude Code 与 Codex。
+- **参考图**：13 个视觉方向图鉴横幅图 https://raw.githubusercontent.com/star-evan/design/main/assets/hero-banner.jpg
+- **类型**：代码+模型混合（视觉方向约定 + Gemini/GPT 样本图）
+
+### 434. inhouse — 像设计工作室一样建站：多方向竞稿加五道门 🟡
+- **作者**：infiniV
+- **仓库**：https://github.com/infiniV/inhouse（0★，MIT，2026-12-22 核验；创建 2026-12-21；`skills/inhouse/SKILL.md`）
+- **一句话**：像小型设计工作室一样建站：不同 agent 分别查证事实、写故事、分镜滚动、做两三个竞稿方向并对照真实参考站评审，再建站、加动效、逐宽度挑刺，五道批准门，支持 Codex。
+- **参考图**：同一 brief 五个零样本建站对比图 https://raw.githubusercontent.com/infiniV/inhouse/main/.github/bench.webp
+- **类型**：代码生成（多 agent 建站 + 动效）
+
+### 435. web-craft — 模块化设计工程：反 AI 味 + 动效标准 🟡
+- **作者**：thommybabaprs
+- **仓库**：https://github.com/thommybabaprs/web-craft（0★，MIT，2026-12-22 核验；创建 2026-12-21；根目录 SKILL.md）
+- **一句话**：模块化设计工程 skill：做高完成度网站、SaaS 看板、AI agent UI 与落地页，带反 AI 味规则、动效标准与精选 UI/3D 灵感，支持 Antigravity、Claude Code、Cursor 与 Codex。
+- **参考图**：web-craft 展示站截图 https://raw.githubusercontent.com/thommybabaprs/web-craft/main/assets/showcase-kuzvio.jpg
+- **类型**：设计规则（反 AI 味 + 动效标准）
+
 ---
 
 ## 🖼️ 生图
@@ -1810,6 +1868,27 @@
 - **一句话**：指导 agent 在 Blender 里构建、检查、优化并渲染可复用的写实 3D 世界：Workbench / EEVEE / Cycles 渐进渲染验证、模块化资产复用，重型建模与付费渲染前先经人工批准，README 提及 Codex。
 - **参考图**：3D 世界构建展示图 https://raw.githubusercontent.com/Newzil-git/3DWorldBuilding.skill/main/assets/worldbuilding-showcase.png
 - **类型**：代码生成（Blender 3D 世界渲染）
+
+### 436. boxx-skills — 产品图变大胆编辑海报：boxx-poster-glow-up 🟡
+- **作者**：Kaleel Lawrence-Boxx（klawrenceboxx）
+- **仓库**：https://github.com/klawrenceboxx/boxx-skills（0★，MIT，2026-12-22 核验；创建 2026-12-20；`skills/design/boxx-poster-glow-up/SKILL.md`）
+- **一句话**：作者做 reels 用的 skill 集，首个是海报 glow-up：任意产品或角色图五步变大胆编辑海报——主体放大、标题巨大、从主体取色、主体与标题相接、半调或霓虹收尾，带脚本与 ChatGPT 提示词，支持 Codex。
+- **参考图**：七张糖果色海报成品图 https://raw.githubusercontent.com/klawrenceboxx/boxx-skills/main/.github/assets/banner.jpg
+- **类型**：代码+模型混合（海报脚本 + ChatGPT 提示词）
+
+### 437. gpt-image-api-skill — GPT Image 四档预设：估价、批处理、钥匙串存 key 🟡
+- **作者**：asv3nd3r
+- **仓库**：https://github.com/asv3nd3r/gpt-image-api-skill（1★，Apache-2.0，2026-12-22 核验；创建 2026-12-20；`.agents/skills/gpt-image-api/SKILL.md`）
+- **一句话**：给 Codex 的 GPT Image 生图 skill：照片、透明抠图与精确编辑四档质量预设，批处理、自动估算美元成本、macOS 钥匙串存 key，用自己的 API 计费。
+- **参考图**：东京主题四档预设对比图（standard 档） https://raw.githubusercontent.com/asv3nd3r/gpt-image-api-skill/main/docs/preview/tokyo-standard.webp
+- **类型**：模型生成（OpenAI Images API）
+
+### 438. tressform — Blender 风格化头发：单图参考建连续薄面发束 🟡
+- **作者**：Lynays
+- **仓库**：https://github.com/Lynays/tressform（stars 未核验，自定义使用许可（见仓库 LICENSE），2026-12-22 核验；创建日期未核验，hotskills.dev feed 线索补录；根目录 SKILL.md）
+- **一句话**：Blender Agent Skill：根据单张或多视图参考分析、制作、续做与评审风格化连续薄面头发，交付可编辑 .blend 工程，README 提及 Codex。
+- **参考图**：编发造型灰模展示图 https://raw.githubusercontent.com/Lynays/tressform/main/docs/showcase/braided-side-bun-astra-clay.jpg
+- **类型**：代码生成（Blender 薄面头发建模）
 
 ---
 
@@ -3258,9 +3337,44 @@
 - **参考图**：企鹅入青花盘静帧图 https://raw.githubusercontent.com/andyhuo520/ink-in-motion/main/docs/stills/penguin.jpg
 - **类型**：模型生成（HappyWan 生视频 + 分镜提示词）
 
+### 439. v2-architecture-video — 建筑科学短片：剖面打开看水位原理 🟡
+- **作者**：youtuber04
+- **仓库**：https://github.com/youtuber04/v2-architecture-video（0★，许可证未声明，2026-12-22 核验；创建 2026-12-20；根目录 SKILL.md）
+- **一句话**：Codex skill：Python + ModernGL 做建筑科学竖屏短片，透视相机接近水工建筑后打开全屏剖面，看水涨过堰顶的过程，几何、相机、水流、箭头、字幕与音效全代码生成。
+- **参考图**：汉江水下堰 20 秒示例场景图 https://raw.githubusercontent.com/youtuber04/v2-architecture-video/main/preview/weir.jpg
+- **类型**：代码生成（Python + ModernGL 剖面动画）
+
+### 440. saas-motion-video-skill — Apple 式 60fps SaaS 宣传片：Remotion 生成 🟡
+- **作者**：rahulloyal
+- **仓库**：https://github.com/rahulloyal/saas-motion-video-skill（1★，MIT，2026-12-22 核验；创建 2026-12-21；`skills/saas-motion-video/SKILL.md`）
+- **一句话**：给 Claude Code、Codex 等 agent 的 Remotion skill：生成 Apple 风格 60fps SaaS 宣传视频、产品演示与 Instagram Reels，仓库带成品 MP4 与预览动图。
+- **参考图**：SaaS 宣传片预览动图 https://raw.githubusercontent.com/rahulloyal/saas-motion-video-skill/main/docs/demo/demo_preview.gif
+- **类型**：代码生成（Remotion 60fps 动效）
+
+### 441. snapcut — 先估价再扣费：生图、生视频、重制与超分 🟡
+- **作者**：peiqiwu74-ui
+- **仓库**：https://github.com/peiqiwu74-ui/snapcut（1★，MIT，2026-12-22 核验；创建 2026-12-21；`skills/snapcut/SKILL.md`）
+- **一句话**：零依赖 Agent Skill + Node.js CLI：AI 生图/生视频、视频重制与超分，先免费估价、提示词草稿经审核、明确确认后才扣费，支持 Codex。
+- **参考图**：视频重制前后对比图 https://raw.githubusercontent.com/peiqiwu74-ui/snapcut/main/docs/assets/remake-demo-compare.jpg
+- **类型**：模型生成（快片 API 生图 / 生视频 / 重制）
+
+### 442. ai-skill-for-saas-motion-videos — SaaS 动效片：Codex + After Effects 可编辑模板 🟡
+- **作者**：unfocusedblender-dev
+- **仓库**：https://github.com/unfocusedblender-dev/ai-skill-for-saas-motion-videos（0★，许可证未声明，2026-12-22 核验；创建 2026-12-21；根目录 SKILL.md）
+- **一句话**：用 Codex 加 Adobe After Effects 把软件演示做成动效产品片、发布视频或安装指南：先定故事、审分镜与动效测试，再建可编辑成片，带 4K AE 模板下载。
+- **参考图**：SaaS 动效预览动图 https://raw.githubusercontent.com/unfocusedblender-dev/ai-skill-for-saas-motion-videos/main/assets/previews/files.gif
+- **类型**：代码生成（After Effects 动效模板）
+
+### 443. build-live2d — Live2D 角色：分层原画、Cubism 绑定与动作评审 🟡
+- **作者**：stvlynn
+- **仓库**：https://github.com/stvlynn/build-live2d（stars 未核验，MIT，2026-12-22 核验；创建日期未核验，hotskills.dev feed 线索补录；根目录 SKILL.md）
+- **一句话**：Live2D 制作 skill：从正侧背三视图做分层原画、Cubism 绑定、手势动画与 VTube Studio 设置评审，README 提及 Codex 安装方式。
+- **参考图**：Lynn 挥手比心 Live2D 动图 https://raw.githubusercontent.com/stvlynn/build-live2d/main/docs/images/lynn.gif
+- **类型**：代码生成（Live2D 绑定与动作）
 
 ## 暂不收录（已查到，缺源头或未核验）
 
+- **2026-12-22 暂缓一批**：suyashrana01/token-lens、newbeeyu/code-history-short（README 未提及 Codex）；harryopo/super-frontend-design、jiorw/qingci-design、poppy-007/poppys-design-skills、hir-sh/ui-ux-graphic-motion-design（无参考图 / 视频）；ankitgarghate05/purple-brand-video-editing-by-ankit、jobaerpasha/jap-video-editing-skills、kamildinani/creative-video-ai-skills、varconti/video-editing-skills、brucegu17/book-to-video、khattakmusavir80/video-editor-skill、yasirk2026/reels-video-skill、ksb1979/explainer-video-studio、wancgaleom/wancgaleom（视频类但 README 无参考图 / 视频）；LinklyAI/awesome-ai-design-skills、shamimnasir/awesome-ai-video-skills、Qixiang-Zhang/Awesome-Free-Codex-Skills（合集型）；aikeliya0997-hub/video-watcher、minatoAI/codex-video-understanding、Zamisku/we-need-astra（看 / 理解视频，非生成，超范围）；M-Yusefi/gamestudio-skill、ziguichen01-oss/Caleb-SolidWorks-Skill、SZnine/eval-meta-design、Gaoqian-lab/video-compliance-skill、rocsomewan/roc-video-downloader、Romen-Adama-Dev/business-central-skills、crocs/redhand、vadimwan/long-haul、dastyar-io/Dastkhat-Writing-Skill（超范围）；sumitparakh/ux-critic（仅 banner.svg 且未提及 Codex）；ReallyFloppyPenguin/easy-app-builder-skill、Paul-Gurcel-Escudero/Round2-Website-Skill、cfy2yue/craftbot-film（无参考图 / 视频）；另 49 条批量生成的“Production Agent Skills … Kit”合集仓库（约 375★）整批排除。
 - **taste-skill 的 X 首发**：流传的是 @rammcodes 演示帖，非作者本人，不作 X 来源。
 - **vibe-creating-skill**：标题仓库 mystijk/vibe-creating-skill 与 README 内 clone 地址 Alisa0808/vibe-creating-skill 不一致，归属存疑，待核对现用仓库名。
 - **Hypit**：agentsuses 22.3k★、1:03 视频，但源头仓库作者未点开确认，源头待追溯。

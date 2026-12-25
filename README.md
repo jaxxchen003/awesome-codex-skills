@@ -4,7 +4,7 @@
 > 先聚焦 design，后续再扩到其他方向。
 > 仓库：https://github.com/jaxxchen003/awesome-codex-skills
 
-📊 **收录 skill：515** ｜ 🕐 **最后更新：2026-12-25** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
+📊 **收录 skill：536** ｜ 🕐 **最后更新：2026-12-26** ｜ 🤖 每日定时更新 ｜ 🌐 **在线预览站：https://jaxxchen003.github.io/awesome-codex-skills/**
 
 ---
 
@@ -97,13 +97,15 @@
 >
 > 2026-12-25：本轮新增 25 条（#491 mega-cook、#492 beamer-skills、#493 skills（hasral）、#494 presentation-studio、#495 konnor-design-system、#496 usual-suspects、#497 Unframe、#498 Taste-skill-frontend-design、#499 lastpixel，网页设计；#500 excalidraw-skill、#501 merch-studio、#502 DAPS，生图；#503 motion-design-studio、#504 remotion-cinecut-skills、#505 remotionforpharmacafe、#506 ai-video-mastery、#507 kinetic-reel-editor、#508 walkthrough-video、#509 Knowledge-Video-Director、#510 venturemotion-skills、#511 map-shorts-maker、#512 in-this-town-video-maker、#513 pencil-portrait-video、#514 transjogja-motion-graphic-skills、#515 brag-3d，生视频；均为 2026-12-23 至 12-24 新建，DAPS 与 lastpixel 由 hotskills.dev feed 线索追溯到原作者）。GitHub Search 本轮 16 次查询（10 次直连成功、2 次改走家宽代理成功、4 次未认证限流 403 未取到）共 120 个窗口内未收录候选（含 hotskills 线索 5 条），核验后 25 条入库；其余 95 条因未提及 Codex、无参考图 / 视频、仅横幅 / SVG 图、翻译移植或超范围暂缓，见“暂不收录”。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区首轮均 403、重试一次仍 403，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未定位到过去 24 小时内新发布的 design skill 原帖（仅已收 cinetic 报道与 cultofclaude 聚合页，故本轮均为 🟡）。skills.sh 首页已取到（200，JS 渲染、无日期字段）；agentsuses 首页已取到（200，未见带日期新条目）；open-design.ai 首页已取到（200，未见带日期新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新至 2026-12-23，带出 DAPS、lastpixel 两条入库，character-3d、logan-view、whatif-flat 因 README 未提及 Codex 暂缓）。
 >
+> 2026-12-26：本轮新增 21 条（#516 super-designer、#517 aesthera-design-skill、#518 spaces-design-skill、#519 material3-web-design-skill、#520 genese、#521 client-handover，网页设计；#522 blender-interior-design、#523 AnimeBreaker、#524 skills（leap-ai）、#525 vdc-visual-development-creator，生图；#526 home-video-to-3d、#527 reel-studio、#528 antigravity-skills、#529 science-video-production-skill、#530 lightbox、#531 ecommerce-video-studio、#532 sitereel-skill、#533 video2ue5、#534 academic-video-skills、#535 3d-map-animation-skill、#536 voxel-lyric-video，生视频；均为 2026-12-24 至 12-25 新建）。GitHub Search 本轮 16 次查询（10 次成功、6 次未认证限流 403 未取到）共 159 个去重候选、98 个未收录，核验后 21 条入库；其余 77 条因未提及 Codex、无参考图 / 视频、仅 SVG / 徽章图、疑似搬运聚合或超范围暂缓，见“暂不收录”。供应链拦截（校准版四条）本轮无命中被拦：候选 README 与 SKILL.md 未见 surge.sh、run-on-install、Action-Required、check-tsconfig，-kit 批量仿冒模式未见；NEUstu/academic-video-skills README 含 node_modules 字样，系“技能安装器不会复制 node_modules”的说明、非隐藏 helper，未拦。Reddit 线本轮仍有缺口：www.reddit.com/new RSS 五个分区各尝试一次均 403，Arctic Shift 补查亦失败，未取到帖子列表，本轮 Reddit 覆盖缺失，不编链接。X 线：web search 未定位到过去 24 小时内新发布的 design skill 原帖（仅已收 cinetic 报道，故本轮均为 🟡）。skills.sh 首页已取到（200，JS 渲染、无日期字段）；agentsuses 首页已取到（200，未见带日期新条目）；open-design.ai 首页已取到（200，未见带日期新条目）；SkillsMP 返回 403，聚合站覆盖有缺口。hotskills.dev feed.xml 已取到（200，最新仍至 2026-12-23，无新条目）。
+
 ---
 
 ## 📑 目录
 
-- [🌐 网页设计](#-网页设计)（226）
-- [🖼️ 生图](#️-生图)（48）
-- [🎬 生视频](#-生视频)（241）
+- [🌐 网页设计](#-网页设计)（232）
+- [🖼️ 生图](#️-生图)（52）
+- [🎬 生视频](#-生视频)（252）
 - [🤝 参与方式](#-参与方式)
 - [⚠️ 免责声明](#️-免责声明)
 
@@ -1762,6 +1764,48 @@
 - **参考图**：编辑示例图 https://raw.githubusercontent.com/hader-oss/lastpixel/main/docs/media/group-parts.jpg
 - **类型**：设计工具（幻灯可视化编辑）
 
+### 516. super-designer — 跨 agent UI/UX 与动效：46 条规则审计 + 9 个展示项目 🟡
+- **作者**：vominhthanh2001
+- **仓库**：https://github.com/vominhthanh2001/super-designer（1★，许可证未声明，2026-12-26 核验；创建 2026-12-25；skill/super-designer/SKILL.md）
+- **一句话**：Claude Code、Codex 与 Gemini 通用设计 skill：UI/UX、动效、滚动与反 AI 味，带 46 条规则审计器和 9 个已验证展示项目。
+- **参考图**：示例图 https://raw.githubusercontent.com/vominhthanh2001/super-designer/main/docs/media/super-designer-preview.gif
+- **类型**：设计规则（UI/UX + 动效审计）
+
+### 517. aesthera-design-skill — 先找原创想法再建站，建完检查真实页面 🟡
+- **作者**：KesavGopan10
+- **仓库**：https://github.com/KesavGopan10/aesthera-design-skill（1★，MIT，2026-12-26 核验；创建 2026-12-25；skills/aesthera/SKILL.md）
+- **一句话**：网站设计 skill，支持 Claude Code、Codex 与 Cursor：先为站点找原创想法、构建，再检查真实页面。
+- **参考图**：示例图 https://raw.githubusercontent.com/KesavGopan10/aesthera-design-skill/main/examples/pictures/orrery-beans.webp
+- **类型**：设计规则（网站设计流程）
+
+### 518. spaces-design-skill — 可测量的 UI 规则：对比度、字号与 44px 触控目标 🟡
+- **作者**：Suntorlin
+- **仓库**：https://github.com/Suntorlin/spaces-design-skill（0★，MIT，2026-12-26 核验；创建 2026-12-25；skills/spaces-design-free/SKILL.md）
+- **一句话**：Claude Code 与 Codex 的可测量 UI 规则 skill：对比度、字体层级、4px 间距与 44px 触控目标。
+- **参考图**：示例图 https://raw.githubusercontent.com/Suntorlin/spaces-design-skill/main/docs/images/compare-targets.png
+- **类型**：设计规则（UI 测量规范）
+
+### 519. material3-web-design-skill — Material Design 3 网页设计 + 质检双 skill 🟡
+- **作者**：thinnguyendev
+- **仓库**：https://github.com/thinnguyendev/material3-web-design-skill（0★，MIT，2026-12-26 核验；创建 2026-12-25；skills/material3-web-design/SKILL.md，2 个 skill）
+- **一句话**：Material Design 3 网页设计 agent skill：M3 tokens、布局数学、Standard/Expressive 动效与反 AI 味审计，英越双语。
+- **参考图**：示例图 https://raw.githubusercontent.com/thinnguyendev/material3-web-design-skill/main/docs/images/m3-charts-light.png
+- **类型**：设计规则（Material Design 3）
+
+### 520. genese — 给 AI 一套规则包：会聊、会画、会写、会查 🟡
+- **作者**：DaviMark
+- **仓库**：https://github.com/DaviMark/genese（0★，MIT，2026-12-26 核验；创建 2026-12-24；.claude/skills/graphify/SKILL.md，5 个 skill）
+- **一句话**：葡语规则包：把链接给 AI，它便按好团队的方式对话、设计、编程与检查，支持 Codex 等多 agent，含设计系统技能。
+- **参考图**：示例图 https://raw.githubusercontent.com/DaviMark/genese/main/docs/imagens/passos.png
+- **类型**：设计规则（规则包 + 设计系统）
+
+### 521. client-handover — 网站交付：文档 + 真实站点旁白操作视频 + PDF 🟡
+- **作者**：DEABELA
+- **仓库**：https://github.com/DEABELA/client-handover（1★，MIT，2026-12-26 核验；创建 2026-12-24；SKILL.md）
+- **一句话**：Claude Code 与 Codex 交付 skill：网站或应用做完后生成交接文档、真实站点的旁白操作视频与 PDF，支持多语言。
+- **参考图**：示例图 https://raw.githubusercontent.com/DEABELA/client-handover/main/docs/images/editor.png
+- **类型**：代码生成（录屏旁白 + 文档）
+
 ## 🖼️ 生图
 
 ### 14. baoyu-design — Claude Design 本地化 🟡
@@ -2114,6 +2158,34 @@
 - **一句话**：从一张立绘到可复查的角色工程：14 个协作 Skill 覆盖角色设定、Blender 建模、技术美术与 Live2D 制作，内置离线知识库，支持 Codex。
 - **参考图**：角色设定集流程图 https://raw.githubusercontent.com/LiarMTTT/DAPS/main/assets/showcase/MTTT.sir-%E8%A7%92%E8%89%B2%E8%AE%BE%E5%AE%9A%E9%9B%86%E7%94%9F%E4%BA%A7%E6%B5%81%E7%A8%8B%E5%9B%BE-2026-12-18.png
 - **类型**：混合（角色设定 + 3D/Live2D）
+
+### 522. blender-interior-design — 平面图变可编辑 Blender 家：挪桌椅、查间距 🟡
+- **作者**：DA1OOO
+- **仓库**：https://github.com/DA1OOO/blender-interior-design（0★，GPL-3.0，2026-12-26 核验；创建 2026-12-25；SKILL.md）
+- **一句话**：Codex skill：把平面图变成可编辑的 Blender 室内场景，试布局并检查家具间距。
+- **参考图**：示例图 https://raw.githubusercontent.com/DA1OOO/blender-interior-design/main/docs/images/apartment.png
+- **类型**：代码生成（Blender 室内场景）
+
+### 523. AnimeBreaker — 手绘角色设计 + Three.js 动画短片 🟡
+- **作者**：akufikri
+- **仓库**：https://github.com/akufikri/AnimeBreaker（1★，许可证未声明，2026-12-26 核验；创建 2026-12-25；SKILL.md）
+- **一句话**：DRAW 模式角色设计与 Three.js 动漫 agent skill，支持 Codex：画经验证的角色设定表，带连续性检查做动画短片。
+- **参考图**：示例图 https://raw.githubusercontent.com/akufikri/AnimeBreaker/main/assets/dew-cover.png
+- **类型**：代码+模型混合（角色设定 + Three.js）
+
+### 524. skills（leap-ai） — Leap 官方 skill：图片、产品图、视频广告一 API 🟡
+- **作者**：leap-ai
+- **仓库**：https://github.com/leap-ai/skills（0★，MIT，2026-12-26 核验；创建 2026-12-25；skills/leap-product-photos/SKILL.md，4 个 skill）
+- **一句话**：Leap 官方 agent skills，支持 Codex：用一个 API 做图片、产品照片、视频广告、配音、音乐与 3D 模型。
+- **参考图**：示例图 https://gpdiatw6a9ifgvnx.public.blob.vercel-storage.com/media/drop/model-lanes/ml-flux-exploring-tart.2c59c5c4.jpg
+- **类型**：模型生成（Leap API 生图/生视频）
+
+### 525. vdc-visual-development-creator — Inkscape 矢量图 + UI 设计 + 印刷 PDF 🟡
+- **作者**：felipeleaos
+- **仓库**：https://github.com/felipeleaos/vdc-visual-development-creator（0★，MIT，2026-12-26 核验；创建 2026-12-24；skills/accessibility-review/SKILL.md，17 个 skill）
+- **一句话**：视觉开发合集，支持 Claude Code 与 Codex：Inkscape 矢量艺术、网站审计、UI 设计与可印刷 PDF。
+- **参考图**：示例图 https://raw.githubusercontent.com/felipeleaos/vdc-visual-development-creator/main/assets/exemplo.png
+- **类型**：代码生成（SVG 矢量图）
 
 ## 🎬 生视频
 
@@ -3882,6 +3954,83 @@
 - **参考图**：海报图 https://raw.githubusercontent.com/yessur3808/brag-3d/main/examples/poster.jpg
 - **类型**：代码生成（3D 场景预告片）
 
+### 526. home-video-to-3d — 居家影片变卡通 3D 房子：附 three.js 骨架 🟡
+- **作者**：s19003045
+- **仓库**：https://github.com/s19003045/home-video-to-3d（2★，MIT，2026-12-26 核验；创建 2026-12-25；skills/home-video-to-3d/SKILL.md）
+- **一句话**：给 Claude Code 与 Codex 的 skill：把居家影片做成有家人生活的卡通风格 3D 房子，附可直接运行的 three.js 骨架。
+- **参考图**：示例图 https://raw.githubusercontent.com/s19003045/home-video-to-3d/main/docs/morning.jpg
+- **类型**：代码生成（three.js 3D 房子）
+
+### 527. reel-studio — 剪 Reel、拆 Reel：动效、声音与发布一条龙 🟡
+- **作者**：ravigupta2
+- **仓库**：https://github.com/ravigupta2/reel-studio（1★，许可证未声明，2026-12-26 核验；创建 2026-12-25；SKILL.md）
+- **一句话**：视频编辑 skill：逆向拆解 Reels、动效图形、声音设计与发布，含本地 FFmpeg 工具，支持 Codex、Claude 与 ChatGPT。
+- **参考图**：示例图 https://raw.githubusercontent.com/ravigupta2/reel-studio/main/examples/preview-sheet.png
+- **类型**：代码+模型混合（FFmpeg 剪辑 + 动效）
+
+### 528. antigravity-skills — 31 个创作者 skill：100 种纯代码电影风格 🟡
+- **作者**：8toy
+- **仓库**：https://github.com/8toy/antigravity-skills（4★，MIT，2026-12-26 核验；创建 2026-12-25；animation-skills/skills/anthropic/SKILL.md，32 个 skill）
+- **一句话**：31 个 AI agent skills 合集：100 种纯代码电影风格、分层纪录片、16 种动画短片模板与 Instagram 增长，含 2 个 Rust CLI。
+- **参考图**：示例图 https://raw.githubusercontent.com/8toy/antigravity-skills/main/docs/images/newton-showcase-grid.jpg
+- **类型**：代码生成（纯代码电影风格）
+
+### 529. science-video-production-skill — 数据驱动科普视频：事实台账 + 非 PPT 动效 🟡
+- **作者**：zhengvictor78-byte
+- **仓库**：https://github.com/zhengvictor78-byte/science-video-production-skill（0★，MIT，2026-12-26 核验；创建 2026-12-25；science-video-production/SKILL.md）
+- **一句话**：科普讲解视频 agent skill：事实台账、快剪脚本、非 PPT 动效、动态字幕、CC0 配乐与质检。
+- **参考图**：示例图 https://raw.githubusercontent.com/zhengvictor78-byte/science-video-production-skill/main/docs/case-study-contact-sheet.jpg
+- **类型**：代码生成（科普讲解视频）
+
+### 530. lightbox — 一文件夹照片变 4K 灯箱视频：胶片去色罩 🟡
+- **作者**：fish2lab
+- **仓库**：https://github.com/fish2lab/lightbox（4★，MIT，2026-12-26 核验；创建 2026-12-25；skills/lightbox/SKILL.md）
+- **一句话**：CLI + agent skill，支持 Claude Code 与 Codex：把一文件夹照片做成摄影师灯箱上的 4K 视频，含 35mm/中画幅/4x5 胶片与负片幻灯。
+- **参考图**：示例图 https://raw.githubusercontent.com/fish2lab/lightbox/main/docs/light-table-film-formats.jpg
+- **类型**：代码生成（照片灯箱视频）
+
+### 531. ecommerce-video-studio — 同一条带货视频换两个开头：先看前三秒 🟡
+- **作者**：suzanncuu-beep
+- **仓库**：https://github.com/suzanncuu-beep/ecommerce-video-studio（0★，许可证未声明，2026-12-26 核验；创建 2026-12-25；SKILL.md）
+- **一句话**：AI 电商视频工作室：同一条带货视频换两个开头，浏览器本地连看前三秒、筛选 MP4、导出片单，附 Codex Skill 与实拍示例。
+- **参考图**：示例图 https://raw.githubusercontent.com/suzanncuu-beep/ecommerce-video-studio/main/assets/openings.gif
+- **类型**：代码生成（电商视频开头筛选）
+
+### 532. sitereel-skill — 网址变 Screen-Studio 式产品演示视频 🟡
+- **作者**：892041548
+- **仓库**：https://github.com/892041548/sitereel-skill（0★，MIT，2026-12-26 核验；创建 2026-12-25；SKILL.md）
+- **一句话**：把任意网站 URL 变成 Screen-Studio 风格产品演示视频，零 Playwright、零 FFmpeg、零 npm 安装，支持 Codex。
+- **参考图**：示例图 https://raw.githubusercontent.com/892041548/sitereel-skill/main/docs/shot-1-hero.png
+- **类型**：代码生成（网站演示视频）
+
+### 533. video2ue5 — 照片/视频重建可编辑 Blender 与 UE5 场景 🟡
+- **作者**：quietpilotpeter
+- **仓库**：https://github.com/quietpilotpeter/video2ue5（0★，MIT，2026-12-26 核验；创建 2026-12-25；SKILL.md）
+- **一句话**：Codex skill：把照片和视频变成 Blender 与 Unreal Engine 5 可编辑 3D 场景，匹配相机、检查几何并与原片 4K 对比。
+- **参考图**：示例图 https://raw.githubusercontent.com/quietpilotpeter/video2ue5/main/examples/beach/preview.webp
+- **类型**：代码生成（3D 场景重建）
+
+### 534. academic-video-skills — 论文与实验数据变可核查讲解视频 🟡
+- **作者**：NEUstu
+- **仓库**：https://github.com/NEUstu/academic-video-skills（0★，许可证未声明，2026-12-26 核验；创建 2026-12-25；skills/academic-video/SKILL.md，4 个 skill）
+- **一句话**：面向 Codex 的学术可视化与视频制作技能集：用论文、代码和实验数据生成可核查讲解视频，支持 LaTeX、Manim 与 Three.js。
+- **参考图**：示例图 https://raw.githubusercontent.com/NEUstu/academic-video-skills/main/docs/pca.webp
+- **类型**：代码生成（学术讲解视频）
+
+### 535. 3d-map-animation-skill — CSV 变 3D 地图动画：国家高度即数字 🟡
+- **作者**：ahsakib
+- **仓库**：https://github.com/ahsakib/3d-map-animation-skill（1★，许可证未声明，2026-12-26 核验；创建 2026-12-24；skills/3d-map-animation/SKILL.md）
+- **一句话**：把 CSV 变成 3D 地图动画视频，支持 Claude Code 与 Codex：每个国家高度等于其数值、顶部插国旗，本机渲染。
+- **参考图**：示例图 https://raw.githubusercontent.com/ahsakib/3d-map-animation-skill/main/media/demo.webp
+- **类型**：代码生成（3D 地图动画）
+
+### 536. voxel-lyric-video — 给 agent 一首歌，还你 3D 体素歌词视频 🟡
+- **作者**：theandroguy
+- **仓库**：https://github.com/theandroguy/voxel-lyric-video（2★，MIT，2026-12-26 核验；创建 2026-12-24；skills/voxel-lyric-video/SKILL.md）
+- **一句话**：给 AI agent 一首歌，得到 Blender 本地渲染的 3D 体素歌词视频，支持 Claude Code、Codex、Cursor 与 Antigravity。
+- **参考图**：示例图 https://raw.githubusercontent.com/theandroguy/voxel-lyric-video/main/assets/showreel.webp
+- **类型**：代码生成（Blender 体素歌词视频）
+
 ## 暂不收录（已查到，缺源头或未核验）
 
 - **2026-12-23 暂缓一批**：GitDimONE/skills、Senku24/as-i-like、isisalencastro/design-motion-skills、RustyDrops/ember-design-skills、karozi/awesome-design-skills-and-artifacts、fhecout/motion-com-codigo、pkok1099/sakura-pastel-design、quick-sense-innovation/Skills、xndxyy/phase-motion、kubandam/ui-design、leokaibusiness-cell/code-to-video-studio、samirhail917-collab/logo-design-skill、GowtamChilukoti/ui-ux-design-skills、Ga-lib/dooms-spell、babicat4242-svg/muse-2-prompt-public、pyojeonglim/ui-motion-polish-ko（emilkowalski/skills 韩语版复刻）等 README 未提及 Codex；Medves/codex-web-design-skills、cfviotti/design-engineering-skills、riccardofala/forma、JONJI-32/contents_automation、xboad514725-eng/agent-design-kit、ambar-py-404/web-craft-master、mothe7/viral-reel-editor-skill、evanmopsps/videm-skill、tuanpakya/formula-st-video、hypewave-ai/skills、Aboo815/seedance-budget-skill、luqmannulhakimm/ai-video-generator、ChrisWu132/long-video-to-shorts、gnipbao/vox-style-video、wyun100/libtv-skills、XIAOBAI-2004/visual-science-explainer、balarooty/Pi-edit-kit、sorenammd/senior-motion-artist-agent-kit 等无参考图 / 视频；Playa-LimeA/scrapbook-ui（仅贴纸图标图、无界面演示）、Preygle/ai-studio-skill（仅架构横幅图、无成品演示）；sjxbbdb/easyeda-pcb-design（PCB 设计，超范围）、open-my-dev-com/developer-working-docs-skills（项目文档，超范围）、Avichai96/engineering-partner（工程决策，超范围）、pk115/reelwit（视频分析，非生成，超范围）、karthikrshet/awesome-claude-skills（合集型）；其余候选同理暂缓。
@@ -4156,6 +4305,10 @@
 - **2026-12-23 至 12-24 新建候选、README 未提及 Codex 暂缓**：mdotvince/visual-design-language-transfer-beta, Mehrzad25/gapgpt-frontend-design-skill, creepyjunky01/motion-studio-skills, usmandataforge/prompt-motion-studio, PRASADSHINDE117/Pro-Video-Editor-Skill, software-Debug404/bruma, Luiz-ESF/remotion-shorts-skill, XX888QM/promo-video-skill, omaligam/omaliga-article-highlights, Razzshare102/video-skills, kianmax0/kuhn-personal-skills, soolutions-io/support-skill, vaishu0802/SkillPulse-AI, KowL/alphaloom-skill, vlumis-ai/reel-video-effects, Jentos2020/story-video, abcdefg666777/ai-vertical-video-skill, kutuplabs/claude-keep-awake-skill, Frox-AI/map-shorts-combined-skill, vuuhaomyhang-cmd/aira-minh-hoa, feelinganubhav/claude-video-effects, email-marketing-skills-hub/mcp-connections-skills, HaniOmar57/nammy4u-reminder, AYuSH-Kr-18/syllabus-to-video, Huangxy-Minel/remote-agent, katsudc/motion-sfx, aakiev/porchlight, AbdullahMalik17/boutique-viral-video-editor, vividanalyticsuk/tenderline-ai-integrations, bergvictor/battle-training-claude-plugin, m4nasx3-create/data-analyst-job-market-dashboard, newraina/dataforseo-antigravity-plugin, Posaidon68/posaidon68.github.io, chinaxay44-ansei/video-copybook, nemuio-o/atlassian-spacing-layout, nemuio-o/carbon-spacing-grid, Aryanch1/StyleCompass, Rocks-Phone/website-design-fixes, CheshireMew/character-3d, hoodini/logan-view, APROChanel/whatif-flat（有媒体或 skill 本体，但 README 0 处提及 Codex）。
 - **2026-12-23 至 12-24 新建候选、无参考图 / 视频暂缓**：SamikSEO/scaleplay-web-design, spiderman991/easyeda-pcb-craft, Alkhasyyatulloh/codex-skill-load-test-designer, Alkhasyyatulloh/codex-skill-design-system-auditor, getfigala/skills, RsGoksel/design-system-craft, mmd-mokh/agent-os, KingsleyHK0323/AI_UI_Design, nikolasfaria/gpt-sound-director, 00vchannel/video-edit-sound-director-00vchannel, gokulrajmisox/Gokulraj-templates, Abbyleigh/abboryn-motion-design-skills, junhez9945-art/remotion-video-qa, abcdefg666777/xingling-director-skill, vanessaxuspace-dot/remote-opportunity-scout, benthepythondev00/tarifaoficio-skill, gl00mt1t4n/gl00m-studio, jikefan/ios-device-qa-skills, benthepythondev00/fmcsa-carrierfeed-skill, heyalizaid/supermacaw-plugin, benthepythondev00/builtin-jobs-scraper-skill, makingendless/endless-mcp, FW1201/codex-video-studio, Benson9167/antigravity-codex-copilot, pinkrider/codex-premium-ad-video, PranavSlathia/bmm-skills, songmingdi123-cloud/free-video-agent-skill, wangwei1237/viral-video, HayatoG/skill-mcp-plugin, hemant-rgb/creatoros-skill, tryh3-com/mannequin-reference-video, itshassnain786/Hook-to-reel-skill, rafanshya/anime-explainer, hangxn/skill-clone-website-universal, Yuelong-Wang/Goose-video-to-obsidian-illustrated, Hijukishi/menudesign-motion, lanterninc/year-in-code, Maitland-mt/jianying-hybrid-mcp-skill, imrishabhchauhan/vibe-copywriting, jounjunhao-cloud/local-comfy, TwistDesign/twist-lab-skills, kennedy122112/figcraft-steroids（提及 Codex，但 README 无媒体）。
 - **2026-12-23 至 12-24 新建候选、仅横幅 / SVG 图、翻译移植或超范围暂缓**：phantumblade/buongusto、9Neres/ValleyMotion（仅横幅图）；rfxvsl-lab/ridho-ui-design、sawaruto123/creative-agent-skills、aclxkatirant/make-better-ui（仅 SVG 图）；pyojeonglim/launch-video-skill-ko（原作 latent-spaces/brag 的韩文移植，非原作者首发）；Archangel1101/OpenPCB-Skill（PCB 设计）、benthepythondev00/listingrail-managed-data-feeds-skill（数据订阅）、rishmesheriff/tiktok-social-cleanup（账号清理）、sldgtr/video2skill（教程转 skill）、Motion-Minds/motionmind-sfx（纯音效）、amirmsvi/roku-tv-skills（Roku TV 开发）超范围。
+
+- **2026-12-24 至 12-25 新建候选、README 未提及 Codex 暂缓**：AresJef/griller, GramCrewHQ/gramcrew-claude-plugin, Kingvic300/motion-design-skill, MercyDeGreat/motion-edit-lab, Nearastro/skils-remotion-3d-ai-free, UnknownUser03393/moon-design, aisflows/decadre-mcp-skill, alkiory/custom-design-lab, alkiory/skills, bugeeseongjin/sonic-motion, christianjohnston-ai/chatgpt-video-music, cutboost/cutboost-voice, flreey/pictohd-skills, joey-cgt/aaron-editorial-motion, manishgamer021/ai-video-automation-factory, manoranjanpatra188-alt/chintus-website-skill, mmd607/media-automation-builder, mohanadbahran-ux/tactile-3d-motion, mohit-uchit/beyond-the-query-video-editor, muhnashikhuddin-beep/remotion-shorts-id, nianfangomo-bit/ai-daily-pipeline, nikhiljangid120/nj-studio, pegasustortoiseanger/design-engineering-skills, pendekarAI/auto-caption-motion, rafaelcampos07/faeldobrejo-design-skill, rajababu87/remote-scout, reminixhq/skills, rf-morais/skill-criacao-motion-design, shanethabossS/remotion-cartoon-ads-skill, swapnilAP-dev/Stickman-3d-short-, xFurti/launch-film-skills, yannisgu/capricode-docs-plugin, zerogaara/fusion-motion-design-skill, zhshy/ai-video-editing-pipeline。
+- **2026-12-24 至 12-25 新建候选、提及 Codex 但无参考图 / 视频暂缓**：15249287611/seedance-video-skill, Alkhasyyatulloh/codex-skill-mcp-server-design-planner, Hejunlong27/minimax-h3-comic-video-director, Muz-MK7/muzskills, P-Essonam/onecut-skills, Perdokrull/ui-design-references, TASKILYTECH/vibe-editing-ai-workflow-guide, TASKILYTECH/video-editing-ai-workflow-guide, Ujma21/CodexArena, X-zhoushujia/ai-video-studio-skill, X-zhoushujia/antigravity-agent-skills, atune-dev/atune-agent, bufapinglun/indexed-frontend-design, ck1387/luroa-ko-drawing-animation-studio, edynasty/frontend-ui-skills, eveing-stack/eveing-mv-studio, langerjed/jedai-skills, liesther19940923-lgtm/ui-design-walkthrough, linben3000/superpowers-gis, luis-software-developer/ELITE-UI-UX-DESINGER-SKILL, milkjor/ai-video-production-loop, mollymomoye-dot/backend-admin-prototype-generator, mrdeegital/3d-explainer-video-skill, nanayayaya/video-breakdown-remake, nathanharrosh-cmd/design-rules, quyanqiu/video-six-stage, rudrav21/OffMold-Forma, rushii-girase/design-system-skills, seeliai/skills, shiroidaoqi/design-system-review, tigeregit/commercial-graphic-design, vmake-labs/skills, woody20100715-collab/apple-design, xzh767/video-editor-skills, zhouying-s/ai-dev-six-stages。
+- **2026-12-24 至 12-25 新建候选、仅 SVG / 徽章图、疑似搬运聚合或超范围暂缓**：askdodo-ai/askdodo-skills（仅应用图标 SVG）、Gkyyy830/Apple_ui-design（仅 logo SVG）、woshidongmu/dongmu-skill（仅 skills.sh 徽章图）、AICOLGlobal/ai-leadership-skills（领导力文档，超范围）、muhnashikhuddin-beep/remotion-marketing-video-skill（媒体与链接指向 xsourabhsharma 原仓库，疑似搬运，非原作者首发）、fritzevan9555-svg/code-video-studio（10 个 kit 聚合打包，疑似搬运）、raw-anvil/watchless（视频转笔记，超范围）、windAndLiberty/yuse-frame-check（视频帧质检工具，超范围）。
 
 ## 发现源（只作线索，不当来源）
 
